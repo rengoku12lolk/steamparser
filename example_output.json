@@ -1,0 +1,5646 @@
+{
+  "meta": {
+    "generated_at": "2026-03-13T16:57:32.971271",
+    "tool": "SteamAnalyticsTool v1.0",
+    "methodology": {
+      "deal_score": {
+        "description": "Composite score 0-100 for deal attractiveness",
+        "weights": {
+          "review_quality": "40% \u2014 Bayesian-adjusted review score",
+          "discount_size": "30% \u2014 sqrt-scaled discount percentage",
+          "price_value": "15% \u2014 log-inverse of current price",
+          "popularity": "15% \u2014 log-scaled review count"
+        }
+      },
+      "publisher_score": {
+        "description": "Composite publisher quality score 0-100",
+        "weights": {
+          "avg_review_score": "50%",
+          "positive_title_rate": "30% \u2014 % titles with score \u2265 80",
+          "avg_deal_score": "20%"
+        }
+      }
+    }
+  },
+  "summary": {
+    "total_games": 30,
+    "games_on_sale": 25,
+    "high_value_games": 19,
+    "avg_review_score": 92.4,
+    "avg_discount_pct": 56.6,
+    "top_publishers": [
+      {
+        "publisher": "Valve",
+        "title_count": 1,
+        "titles": [
+          "Portal 2"
+        ],
+        "avg_review_score": 99.0,
+        "positive_title_rate": 100.0,
+        "avg_deal_score": 93.79,
+        "publisher_score": 98.26
+      },
+      {
+        "publisher": "Team Cherry",
+        "title_count": 1,
+        "titles": [
+          "Hollow Knight"
+        ],
+        "avg_review_score": 98.0,
+        "positive_title_rate": 100.0,
+        "avg_deal_score": 81.1,
+        "publisher_score": 95.22
+      },
+      {
+        "publisher": "Supergiant Games",
+        "title_count": 1,
+        "titles": [
+          "Hades"
+        ],
+        "avg_review_score": 96.0,
+        "positive_title_rate": 100.0,
+        "avg_deal_score": 82.62,
+        "publisher_score": 94.52
+      },
+      {
+        "publisher": "ConcernedApe",
+        "title_count": 1,
+        "titles": [
+          "Stardew Valley"
+        ],
+        "avg_review_score": 98.0,
+        "positive_title_rate": 100.0,
+        "avg_deal_score": 76.43,
+        "publisher_score": 94.29
+      },
+      {
+        "publisher": "Maddy Thorson",
+        "title_count": 1,
+        "titles": [
+          "Celeste"
+        ],
+        "avg_review_score": 97.0,
+        "positive_title_rate": 100.0,
+        "avg_deal_score": 78.92,
+        "publisher_score": 94.28
+      }
+    ],
+    "promotion_breakdown": {
+      "deep_discount": 10,
+      "minor_sale": 2,
+      "high_rated_sale": 6,
+      "none": 5,
+      "regular_sale": 6,
+      "major_sale": 1
+    }
+  },
+  "best_value_games": [
+    {
+      "app_id": 115000,
+      "title": "Portal 2",
+      "type": "game",
+      "current_price_usd": 0.99,
+      "original_price_usd": 9.99,
+      "discount_percent": 90,
+      "is_free": false,
+      "release_date": "Nov 13, 2021",
+      "developers": [
+        "Valve"
+      ],
+      "publishers": [
+        "Valve"
+      ],
+      "genres": [
+        "Racing",
+        "Action"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Crafting",
+        "Souls-like",
+        "Co-op",
+        "Relaxing"
+      ],
+      "review_score": 99.0,
+      "review_count": 198000,
+      "review_summary": "",
+      "metacritic_score": 92,
+      "owners_estimate": "1,584,000-2,376,000",
+      "avg_playtime_forever": 217,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/115000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/115000",
+      "fetched_at": "2026-03-13T16:57:32.966940",
+      "deal_score": 93.79,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 116000,
+      "title": "The Witcher 3",
+      "type": "game",
+      "current_price_usd": 7.99,
+      "original_price_usd": 39.99,
+      "discount_percent": 80,
+      "is_free": false,
+      "release_date": "Nov 25, 2023",
+      "developers": [
+        "CD Projekt RED"
+      ],
+      "publishers": [
+        "CD Projekt RED"
+      ],
+      "genres": [
+        "Simulation",
+        "Simulation"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Difficult",
+        "Story Rich",
+        "Turn-Based",
+        "Multiplayer"
+      ],
+      "review_score": 96.0,
+      "review_count": 260000,
+      "review_summary": "",
+      "metacritic_score": 91,
+      "owners_estimate": "2,080,000-3,120,000",
+      "avg_playtime_forever": 261,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/116000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/116000",
+      "fetched_at": "2026-03-13T16:57:32.966952",
+      "deal_score": 85.76,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 119000,
+      "title": "INSIDE",
+      "type": "game",
+      "current_price_usd": 3.99,
+      "original_price_usd": 19.99,
+      "discount_percent": 80,
+      "is_free": false,
+      "release_date": "Nov 20, 2015",
+      "developers": [
+        "Playdead"
+      ],
+      "publishers": [
+        "Playdead"
+      ],
+      "genres": [
+        "Adventure",
+        "Simulation"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Crafting",
+        "Open World",
+        "Multiplayer",
+        "Turn-Based"
+      ],
+      "review_score": 93.0,
+      "review_count": 65000,
+      "review_summary": "",
+      "metacritic_score": 90,
+      "owners_estimate": "520,000-780,000",
+      "avg_playtime_forever": 159,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/119000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/119000",
+      "fetched_at": "2026-03-13T16:57:32.966988",
+      "deal_score": 85.2,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 107000,
+      "title": "Disco Elysium",
+      "type": "game",
+      "current_price_usd": 7.99,
+      "original_price_usd": 39.99,
+      "discount_percent": 80,
+      "is_free": false,
+      "release_date": "Nov 22, 2015",
+      "developers": [
+        "ZA/UM"
+      ],
+      "publishers": [
+        "ZA/UM"
+      ],
+      "genres": [
+        "Indie",
+        "RPG"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Difficult",
+        "Co-op",
+        "Multiplayer",
+        "Pixel Art"
+      ],
+      "review_score": 92.0,
+      "review_count": 78000,
+      "review_summary": "",
+      "metacritic_score": 87,
+      "owners_estimate": "624,000-936,000",
+      "avg_playtime_forever": 384,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/107000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/107000",
+      "fetched_at": "2026-03-13T16:57:32.966820",
+      "deal_score": 82.85,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 121000,
+      "title": "Subnautica",
+      "type": "game",
+      "current_price_usd": 7.49,
+      "original_price_usd": 29.99,
+      "discount_percent": 75,
+      "is_free": false,
+      "release_date": "Nov 22, 2017",
+      "developers": [
+        "Unknown Worlds"
+      ],
+      "publishers": [
+        "Unknown Worlds"
+      ],
+      "genres": [
+        "Horror",
+        "Racing"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Souls-like",
+        "Roguelike",
+        "Co-op",
+        "Funny"
+      ],
+      "review_score": 92.0,
+      "review_count": 120000,
+      "review_summary": "",
+      "metacritic_score": 87,
+      "owners_estimate": "960,000-1,440,000",
+      "avg_playtime_forever": 316,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/121000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/121000",
+      "fetched_at": "2026-03-13T16:57:32.967015",
+      "deal_score": 82.67,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 100000,
+      "title": "Hades",
+      "type": "game",
+      "current_price_usd": 14.99,
+      "original_price_usd": 24.99,
+      "discount_percent": 75,
+      "is_free": false,
+      "release_date": "Nov 1, 2016",
+      "developers": [
+        "Supergiant Games"
+      ],
+      "publishers": [
+        "Supergiant Games"
+      ],
+      "genres": [
+        "Simulation",
+        "RPG"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Pixel Art",
+        "Funny",
+        "Roguelike",
+        "Atmospheric"
+      ],
+      "review_score": 96.0,
+      "review_count": 220000,
+      "review_summary": "",
+      "metacritic_score": 89,
+      "owners_estimate": "1,760,000-2,640,000",
+      "avg_playtime_forever": 658,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/100000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/100000",
+      "fetched_at": "2026-03-13T16:57:32.966689",
+      "deal_score": 82.62,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 104000,
+      "title": "Hollow Knight",
+      "type": "game",
+      "current_price_usd": 7.49,
+      "original_price_usd": 14.99,
+      "discount_percent": 50,
+      "is_free": false,
+      "release_date": "Nov 7, 2017",
+      "developers": [
+        "Team Cherry"
+      ],
+      "publishers": [
+        "Team Cherry"
+      ],
+      "genres": [
+        "Adventure",
+        "Adventure"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Multiplayer",
+        "Funny",
+        "Survival",
+        "Relaxing"
+      ],
+      "review_score": 98.0,
+      "review_count": 250000,
+      "review_summary": "",
+      "metacritic_score": 90,
+      "owners_estimate": "2,000,000-3,000,000",
+      "avg_playtime_forever": 452,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/104000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/104000",
+      "fetched_at": "2026-03-13T16:57:32.966781",
+      "deal_score": 81.1,
+      "is_high_value": true,
+      "promotion_type": "high_rated_sale"
+    },
+    {
+      "app_id": 109000,
+      "title": "Monster Hunter: World",
+      "type": "game",
+      "current_price_usd": 9.99,
+      "original_price_usd": 39.99,
+      "discount_percent": 75,
+      "is_free": false,
+      "release_date": "Nov 20, 2016",
+      "developers": [
+        "Capcom"
+      ],
+      "publishers": [
+        "Capcom"
+      ],
+      "genres": [
+        "Strategy",
+        "Horror"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Souls-like",
+        "Atmospheric",
+        "Pixel Art",
+        "Roguelike"
+      ],
+      "review_score": 88.0,
+      "review_count": 290000,
+      "review_summary": "",
+      "metacritic_score": 83,
+      "owners_estimate": "2,320,000-3,480,000",
+      "avg_playtime_forever": 376,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/109000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/109000",
+      "fetched_at": "2026-03-13T16:57:32.966845",
+      "deal_score": 81.09,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 113000,
+      "title": "Risk of Rain 2",
+      "type": "game",
+      "current_price_usd": 9.99,
+      "original_price_usd": 24.99,
+      "discount_percent": 75,
+      "is_free": false,
+      "release_date": "Nov 14, 2024",
+      "developers": [
+        "Hopoo Games"
+      ],
+      "publishers": [
+        "Gearbox Publishing"
+      ],
+      "genres": [
+        "Racing",
+        "Sports"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Survival",
+        "Turn-Based",
+        "Pixel Art",
+        "Roguelike"
+      ],
+      "review_score": 90.0,
+      "review_count": 92000,
+      "review_summary": "",
+      "metacritic_score": 85,
+      "owners_estimate": "736,000-1,104,000",
+      "avg_playtime_forever": 193,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/113000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/113000",
+      "fetched_at": "2026-03-13T16:57:32.966906",
+      "deal_score": 80.64,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 114000,
+      "title": "DOOM Eternal",
+      "type": "game",
+      "current_price_usd": 11.99,
+      "original_price_usd": 59.99,
+      "discount_percent": 80,
+      "is_free": false,
+      "release_date": "Nov 28, 2015",
+      "developers": [
+        "id Software"
+      ],
+      "publishers": [
+        "Bethesda Softworks"
+      ],
+      "genres": [
+        "RPG",
+        "Puzzle"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Roguelike",
+        "Story Rich",
+        "Funny",
+        "Relaxing"
+      ],
+      "review_score": 90.0,
+      "review_count": 72000,
+      "review_summary": "",
+      "metacritic_score": 84,
+      "owners_estimate": "576,000-864,000",
+      "avg_playtime_forever": 165,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/114000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/114000",
+      "fetched_at": "2026-03-13T16:57:32.966928",
+      "deal_score": 80.62,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 118000,
+      "title": "Dead Cells",
+      "type": "game",
+      "current_price_usd": 8.99,
+      "original_price_usd": 24.99,
+      "discount_percent": 70,
+      "is_free": false,
+      "release_date": "Nov 27, 2019",
+      "developers": [
+        "Motion Twin"
+      ],
+      "publishers": [
+        "Motion Twin"
+      ],
+      "genres": [
+        "Sports",
+        "Strategy"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "2D",
+        "Pixel Art",
+        "Roguelike",
+        "Turn-Based"
+      ],
+      "review_score": 91.0,
+      "review_count": 88000,
+      "review_summary": "",
+      "metacritic_score": 85,
+      "owners_estimate": "704,000-1,056,000",
+      "avg_playtime_forever": 643,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/118000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/118000",
+      "fetched_at": "2026-03-13T16:57:32.966976",
+      "deal_score": 80.46,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 124000,
+      "title": "Among Us",
+      "type": "game",
+      "current_price_usd": 1.99,
+      "original_price_usd": 4.99,
+      "discount_percent": 60,
+      "is_free": false,
+      "release_date": "Nov 8, 2024",
+      "developers": [
+        "Innersloth"
+      ],
+      "publishers": [
+        "Innersloth"
+      ],
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Multiplayer",
+        "Atmospheric",
+        "Story Rich",
+        "Open World"
+      ],
+      "review_score": 78.0,
+      "review_count": 320000,
+      "review_summary": "",
+      "metacritic_score": 76,
+      "owners_estimate": "2,560,000-3,840,000",
+      "avg_playtime_forever": 132,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/124000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/124000",
+      "fetched_at": "2026-03-13T16:57:32.967056",
+      "deal_score": 79.2,
+      "is_high_value": false,
+      "promotion_type": "major_sale"
+    },
+    {
+      "app_id": 111000,
+      "title": "Celeste",
+      "type": "game",
+      "current_price_usd": 9.99,
+      "original_price_usd": 19.99,
+      "discount_percent": 50,
+      "is_free": false,
+      "release_date": "Nov 13, 2020",
+      "developers": [
+        "Maddy Thorson"
+      ],
+      "publishers": [
+        "Maddy Thorson"
+      ],
+      "genres": [
+        "Simulation",
+        "Adventure"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Multiplayer",
+        "Pixel Art",
+        "2D",
+        "Atmospheric"
+      ],
+      "review_score": 97.0,
+      "review_count": 115000,
+      "review_summary": "",
+      "metacritic_score": 94,
+      "owners_estimate": "920,000-1,380,000",
+      "avg_playtime_forever": 771,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/111000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/111000",
+      "fetched_at": "2026-03-13T16:57:32.966882",
+      "deal_score": 78.92,
+      "is_high_value": true,
+      "promotion_type": "high_rated_sale"
+    },
+    {
+      "app_id": 120000,
+      "title": "Slay the Spire",
+      "type": "game",
+      "current_price_usd": 12.49,
+      "original_price_usd": 24.99,
+      "discount_percent": 50,
+      "is_free": false,
+      "release_date": "Nov 19, 2018",
+      "developers": [
+        "MegaCrit"
+      ],
+      "publishers": [
+        "Humble Games"
+      ],
+      "genres": [
+        "RPG",
+        "Sports"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Multiplayer",
+        "Atmospheric",
+        "Crafting",
+        "Funny"
+      ],
+      "review_score": 95.0,
+      "review_count": 142000,
+      "review_summary": "",
+      "metacritic_score": 87,
+      "owners_estimate": "1,136,000-1,704,000",
+      "avg_playtime_forever": 228,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/120000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/120000",
+      "fetched_at": "2026-03-13T16:57:32.967000",
+      "deal_score": 77.6,
+      "is_high_value": true,
+      "promotion_type": "high_rated_sale"
+    },
+    {
+      "app_id": 108000,
+      "title": "Divinity: Original Sin 2",
+      "type": "game",
+      "current_price_usd": 17.99,
+      "original_price_usd": 44.99,
+      "discount_percent": 60,
+      "is_free": false,
+      "release_date": "Nov 21, 2022",
+      "developers": [
+        "Larian Studios"
+      ],
+      "publishers": [
+        "Larian Studios"
+      ],
+      "genres": [
+        "Adventure",
+        "Simulation"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Roguelike",
+        "Turn-Based",
+        "Relaxing",
+        "Pixel Art"
+      ],
+      "review_score": 93.0,
+      "review_count": 110000,
+      "review_summary": "",
+      "metacritic_score": 86,
+      "owners_estimate": "880,000-1,320,000",
+      "avg_playtime_forever": 799,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/108000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/108000",
+      "fetched_at": "2026-03-13T16:57:32.966832",
+      "deal_score": 77.3,
+      "is_high_value": true,
+      "promotion_type": "high_rated_sale"
+    },
+    {
+      "app_id": 105000,
+      "title": "Stardew Valley",
+      "type": "game",
+      "current_price_usd": 10.04,
+      "original_price_usd": 14.99,
+      "discount_percent": 33,
+      "is_free": false,
+      "release_date": "Nov 9, 2024",
+      "developers": [
+        "ConcernedApe"
+      ],
+      "publishers": [
+        "ConcernedApe"
+      ],
+      "genres": [
+        "Action",
+        "Puzzle"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Atmospheric",
+        "Crafting",
+        "Souls-like",
+        "Multiplayer"
+      ],
+      "review_score": 98.0,
+      "review_count": 320000,
+      "review_summary": "",
+      "metacritic_score": 96,
+      "owners_estimate": "2,560,000-3,840,000",
+      "avg_playtime_forever": 665,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/105000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/105000",
+      "fetched_at": "2026-03-13T16:57:32.966794",
+      "deal_score": 76.43,
+      "is_high_value": false,
+      "promotion_type": "regular_sale"
+    },
+    {
+      "app_id": 102000,
+      "title": "Cyberpunk 2077",
+      "type": "game",
+      "current_price_usd": 23.99,
+      "original_price_usd": 59.99,
+      "discount_percent": 60,
+      "is_free": false,
+      "release_date": "Nov 18, 2015",
+      "developers": [
+        "CD Projekt RED"
+      ],
+      "publishers": [
+        "CD Projekt RED"
+      ],
+      "genres": [
+        "Indie",
+        "Puzzle"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Atmospheric",
+        "Story Rich",
+        "Funny",
+        "Souls-like"
+      ],
+      "review_score": 87.0,
+      "review_count": 310000,
+      "review_summary": "",
+      "metacritic_score": 84,
+      "owners_estimate": "2,480,000-3,720,000",
+      "avg_playtime_forever": 559,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/102000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/102000",
+      "fetched_at": "2026-03-13T16:57:32.966752",
+      "deal_score": 75.02,
+      "is_high_value": true,
+      "promotion_type": "high_rated_sale"
+    },
+    {
+      "app_id": 106000,
+      "title": "Deep Rock Galactic",
+      "type": "game",
+      "current_price_usd": 17.99,
+      "original_price_usd": 29.99,
+      "discount_percent": 40,
+      "is_free": false,
+      "release_date": "Nov 27, 2019",
+      "developers": [
+        "Ghost Ship Games"
+      ],
+      "publishers": [
+        "Coffee Stain Studios"
+      ],
+      "genres": [
+        "Racing",
+        "Indie"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Funny",
+        "Relaxing",
+        "Turn-Based",
+        "2D"
+      ],
+      "review_score": 97.0,
+      "review_count": 95000,
+      "review_summary": "",
+      "metacritic_score": 90,
+      "owners_estimate": "760,000-1,140,000",
+      "avg_playtime_forever": 171,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/106000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/106000",
+      "fetched_at": "2026-03-13T16:57:32.966807",
+      "deal_score": 74.48,
+      "is_high_value": true,
+      "promotion_type": "regular_sale"
+    },
+    {
+      "app_id": 127000,
+      "title": "Outer Wilds",
+      "type": "game",
+      "current_price_usd": 17.99,
+      "original_price_usd": 29.99,
+      "discount_percent": 40,
+      "is_free": false,
+      "release_date": "Nov 12, 2021",
+      "developers": [
+        "Mobius Digital"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "genres": [
+        "Puzzle",
+        "RPG"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Survival",
+        "Crafting",
+        "Atmospheric",
+        "Open World"
+      ],
+      "review_score": 95.0,
+      "review_count": 62000,
+      "review_summary": "",
+      "metacritic_score": 93,
+      "owners_estimate": "496,000-744,000",
+      "avg_playtime_forever": 512,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/127000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/127000",
+      "fetched_at": "2026-03-13T16:57:32.967116",
+      "deal_score": 73.21,
+      "is_high_value": true,
+      "promotion_type": "regular_sale"
+    },
+    {
+      "app_id": 128000,
+      "title": "Dave the Diver",
+      "type": "game",
+      "current_price_usd": 19.99,
+      "original_price_usd": 29.99,
+      "discount_percent": 33,
+      "is_free": false,
+      "release_date": "Nov 26, 2020",
+      "developers": [
+        "MINTROCKET"
+      ],
+      "publishers": [
+        "MINTROCKET"
+      ],
+      "genres": [
+        "RPG",
+        "Horror"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Pixel Art",
+        "Funny",
+        "Relaxing",
+        "Souls-like"
+      ],
+      "review_score": 93.0,
+      "review_count": 72000,
+      "review_summary": "",
+      "metacritic_score": 90,
+      "owners_estimate": "576,000-864,000",
+      "avg_playtime_forever": 532,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/128000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/128000",
+      "fetched_at": "2026-03-13T16:57:32.967133",
+      "deal_score": 70.47,
+      "is_high_value": false,
+      "promotion_type": "regular_sale"
+    },
+    {
+      "app_id": 126000,
+      "title": "No Man's Sky",
+      "type": "game",
+      "current_price_usd": 29.99,
+      "original_price_usd": 59.99,
+      "discount_percent": 50,
+      "is_free": false,
+      "release_date": "Nov 19, 2024",
+      "developers": [
+        "Hello Games"
+      ],
+      "publishers": [
+        "Hello Games"
+      ],
+      "genres": [
+        "Horror",
+        "Indie"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Pixel Art",
+        "Difficult",
+        "Crafting",
+        "Survival"
+      ],
+      "review_score": 85.0,
+      "review_count": 95000,
+      "review_summary": "",
+      "metacritic_score": 83,
+      "owners_estimate": "760,000-1,140,000",
+      "avg_playtime_forever": 199,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/126000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/126000",
+      "fetched_at": "2026-03-13T16:57:32.967096",
+      "deal_score": 70.13,
+      "is_high_value": true,
+      "promotion_type": "high_rated_sale"
+    },
+    {
+      "app_id": 125000,
+      "title": "Valheim",
+      "type": "game",
+      "current_price_usd": 13.99,
+      "original_price_usd": 19.99,
+      "discount_percent": 30,
+      "is_free": false,
+      "release_date": "Nov 3, 2020",
+      "developers": [
+        "Iron Gate Studio"
+      ],
+      "publishers": [
+        "Coffee Stain Publishing"
+      ],
+      "genres": [
+        "Sports",
+        "Indie"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Pixel Art",
+        "Co-op",
+        "Story Rich",
+        "Crafting"
+      ],
+      "review_score": 89.0,
+      "review_count": 115000,
+      "review_summary": "",
+      "metacritic_score": 83,
+      "owners_estimate": "920,000-1,380,000",
+      "avg_playtime_forever": 235,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/125000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/125000",
+      "fetched_at": "2026-03-13T16:57:32.967078",
+      "deal_score": 69.8,
+      "is_high_value": false,
+      "promotion_type": "regular_sale"
+    },
+    {
+      "app_id": 110000,
+      "title": "Sekiro: Shadows Die Twice",
+      "type": "game",
+      "current_price_usd": 35.99,
+      "original_price_usd": 59.99,
+      "discount_percent": 40,
+      "is_free": false,
+      "release_date": "Nov 8, 2023",
+      "developers": [
+        "FromSoftware"
+      ],
+      "publishers": [
+        "Activision"
+      ],
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Relaxing",
+        "Difficult",
+        "Funny",
+        "Open World"
+      ],
+      "review_score": 91.0,
+      "review_count": 85000,
+      "review_summary": "",
+      "metacritic_score": 83,
+      "owners_estimate": "680,000-1,020,000",
+      "avg_playtime_forever": 132,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/110000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/110000",
+      "fetched_at": "2026-03-13T16:57:32.966869",
+      "deal_score": 69.52,
+      "is_high_value": true,
+      "promotion_type": "regular_sale"
+    },
+    {
+      "app_id": 101000,
+      "title": "Baldur's Gate 3",
+      "type": "game",
+      "current_price_usd": 47.99,
+      "original_price_usd": 59.99,
+      "discount_percent": 20,
+      "is_free": false,
+      "release_date": "Nov 19, 2016",
+      "developers": [
+        "Larian Studios"
+      ],
+      "publishers": [
+        "Larian Studios"
+      ],
+      "genres": [
+        "Puzzle",
+        "Indie"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Open World",
+        "Funny",
+        "Multiplayer",
+        "Pixel Art"
+      ],
+      "review_score": 97.0,
+      "review_count": 180000,
+      "review_summary": "",
+      "metacritic_score": 91,
+      "owners_estimate": "1,440,000-2,160,000",
+      "avg_playtime_forever": 716,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/101000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/101000",
+      "fetched_at": "2026-03-13T16:57:32.966732",
+      "deal_score": 66.15,
+      "is_high_value": false,
+      "promotion_type": "minor_sale"
+    },
+    {
+      "app_id": 112000,
+      "title": "Terraria",
+      "type": "game",
+      "current_price_usd": 9.99,
+      "original_price_usd": 9.99,
+      "discount_percent": 0,
+      "is_free": false,
+      "release_date": "Nov 13, 2022",
+      "developers": [
+        "Re-Logic"
+      ],
+      "publishers": [
+        "Re-Logic"
+      ],
+      "genres": [
+        "Horror",
+        "Sports"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Roguelike",
+        "Co-op",
+        "Funny",
+        "Pixel Art"
+      ],
+      "review_score": 98.0,
+      "review_count": 480000,
+      "review_summary": "",
+      "metacritic_score": 92,
+      "owners_estimate": "3,840,000-5,760,000",
+      "avg_playtime_forever": 369,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/112000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/112000",
+      "fetched_at": "2026-03-13T16:57:32.966895",
+      "deal_score": 59.66,
+      "is_high_value": false,
+      "promotion_type": "none"
+    },
+    {
+      "app_id": 129000,
+      "title": "Palworld",
+      "type": "game",
+      "current_price_usd": 26.99,
+      "original_price_usd": 29.99,
+      "discount_percent": 20,
+      "is_free": false,
+      "release_date": "Nov 9, 2017",
+      "developers": [
+        "Pocketpair"
+      ],
+      "publishers": [
+        "Pocketpair"
+      ],
+      "genres": [
+        "Horror",
+        "Sports"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Pixel Art",
+        "Relaxing",
+        "Multiplayer",
+        "Crafting"
+      ],
+      "review_score": 72.0,
+      "review_count": 220000,
+      "review_summary": "",
+      "metacritic_score": 70,
+      "owners_estimate": "1,760,000-2,640,000",
+      "avg_playtime_forever": 151,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/129000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/129000",
+      "fetched_at": "2026-03-13T16:57:32.967145",
+      "deal_score": 58.42,
+      "is_high_value": false,
+      "promotion_type": "minor_sale"
+    },
+    {
+      "app_id": 117000,
+      "title": "Cuphead",
+      "type": "game",
+      "current_price_usd": 19.99,
+      "original_price_usd": 19.99,
+      "discount_percent": 0,
+      "is_free": false,
+      "release_date": "Nov 1, 2022",
+      "developers": [
+        "Studio MDHR"
+      ],
+      "publishers": [
+        "Studio MDHR"
+      ],
+      "genres": [
+        "Simulation",
+        "RPG"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Souls-like",
+        "Difficult",
+        "Roguelike",
+        "Funny"
+      ],
+      "review_score": 94.0,
+      "review_count": 106000,
+      "review_summary": "",
+      "metacritic_score": 86,
+      "owners_estimate": "848,000-1,272,000",
+      "avg_playtime_forever": 740,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/117000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/117000",
+      "fetched_at": "2026-03-13T16:57:32.966964",
+      "deal_score": 54.06,
+      "is_high_value": false,
+      "promotion_type": "none"
+    },
+    {
+      "app_id": 122000,
+      "title": "Factorio",
+      "type": "game",
+      "current_price_usd": 35.0,
+      "original_price_usd": 35.0,
+      "discount_percent": 0,
+      "is_free": false,
+      "release_date": "Nov 25, 2023",
+      "developers": [
+        "Wube Software"
+      ],
+      "publishers": [
+        "Wube Software"
+      ],
+      "genres": [
+        "Indie",
+        "Adventure"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Atmospheric",
+        "Co-op",
+        "Survival",
+        "Story Rich"
+      ],
+      "review_score": 97.0,
+      "review_count": 88000,
+      "review_summary": "",
+      "metacritic_score": 92,
+      "owners_estimate": "704,000-1,056,000",
+      "avg_playtime_forever": 629,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/122000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/122000",
+      "fetched_at": "2026-03-13T16:57:32.967028",
+      "deal_score": 53.09,
+      "is_high_value": false,
+      "promotion_type": "none"
+    },
+    {
+      "app_id": 123000,
+      "title": "RimWorld",
+      "type": "game",
+      "current_price_usd": 34.99,
+      "original_price_usd": 34.99,
+      "discount_percent": 0,
+      "is_free": false,
+      "release_date": "Nov 4, 2022",
+      "developers": [
+        "Ludeon Studios"
+      ],
+      "publishers": [
+        "Ludeon Studios"
+      ],
+      "genres": [
+        "Indie",
+        "Racing"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Pixel Art",
+        "Multiplayer",
+        "Turn-Based",
+        "Open World"
+      ],
+      "review_score": 96.0,
+      "review_count": 100000,
+      "review_summary": "",
+      "metacritic_score": 90,
+      "owners_estimate": "800,000-1,200,000",
+      "avg_playtime_forever": 335,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/123000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/123000",
+      "fetched_at": "2026-03-13T16:57:32.967039",
+      "deal_score": 52.83,
+      "is_high_value": false,
+      "promotion_type": "none"
+    },
+    {
+      "app_id": 103000,
+      "title": "Elden Ring",
+      "type": "game",
+      "current_price_usd": 59.99,
+      "original_price_usd": 59.99,
+      "discount_percent": 0,
+      "is_free": false,
+      "release_date": "Nov 9, 2024",
+      "developers": [
+        "FromSoftware"
+      ],
+      "publishers": [
+        "Bandai Namco"
+      ],
+      "genres": [
+        "Action",
+        "Puzzle"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Difficult",
+        "Funny",
+        "Roguelike",
+        "Atmospheric"
+      ],
+      "review_score": 95.0,
+      "review_count": 140000,
+      "review_summary": "",
+      "metacritic_score": 91,
+      "owners_estimate": "1,120,000-1,680,000",
+      "avg_playtime_forever": 384,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/103000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/103000",
+      "fetched_at": "2026-03-13T16:57:32.966767",
+      "deal_score": 50.87,
+      "is_high_value": false,
+      "promotion_type": "none"
+    }
+  ],
+  "top_publishers": [
+    {
+      "publisher": "Valve",
+      "title_count": 1,
+      "titles": [
+        "Portal 2"
+      ],
+      "avg_review_score": 99.0,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 93.79,
+      "publisher_score": 98.26
+    },
+    {
+      "publisher": "Team Cherry",
+      "title_count": 1,
+      "titles": [
+        "Hollow Knight"
+      ],
+      "avg_review_score": 98.0,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 81.1,
+      "publisher_score": 95.22
+    },
+    {
+      "publisher": "Supergiant Games",
+      "title_count": 1,
+      "titles": [
+        "Hades"
+      ],
+      "avg_review_score": 96.0,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 82.62,
+      "publisher_score": 94.52
+    },
+    {
+      "publisher": "ConcernedApe",
+      "title_count": 1,
+      "titles": [
+        "Stardew Valley"
+      ],
+      "avg_review_score": 98.0,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 76.43,
+      "publisher_score": 94.29
+    },
+    {
+      "publisher": "Maddy Thorson",
+      "title_count": 1,
+      "titles": [
+        "Celeste"
+      ],
+      "avg_review_score": 97.0,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 78.92,
+      "publisher_score": 94.28
+    },
+    {
+      "publisher": "Playdead",
+      "title_count": 1,
+      "titles": [
+        "INSIDE"
+      ],
+      "avg_review_score": 93.0,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 85.2,
+      "publisher_score": 93.54
+    },
+    {
+      "publisher": "Coffee Stain Studios",
+      "title_count": 1,
+      "titles": [
+        "Deep Rock Galactic"
+      ],
+      "avg_review_score": 97.0,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 74.48,
+      "publisher_score": 93.4
+    },
+    {
+      "publisher": "Humble Games",
+      "title_count": 1,
+      "titles": [
+        "Slay the Spire"
+      ],
+      "avg_review_score": 95.0,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 77.6,
+      "publisher_score": 93.02
+    },
+    {
+      "publisher": "ZA/UM",
+      "title_count": 1,
+      "titles": [
+        "Disco Elysium"
+      ],
+      "avg_review_score": 92.0,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 82.85,
+      "publisher_score": 92.57
+    },
+    {
+      "publisher": "Unknown Worlds",
+      "title_count": 1,
+      "titles": [
+        "Subnautica"
+      ],
+      "avg_review_score": 92.0,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 82.67,
+      "publisher_score": 92.53
+    },
+    {
+      "publisher": "Annapurna Interactive",
+      "title_count": 1,
+      "titles": [
+        "Outer Wilds"
+      ],
+      "avg_review_score": 95.0,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 73.21,
+      "publisher_score": 92.14
+    },
+    {
+      "publisher": "Larian Studios",
+      "title_count": 2,
+      "titles": [
+        "Baldur's Gate 3",
+        "Divinity: Original Sin 2"
+      ],
+      "avg_review_score": 95.0,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 71.72,
+      "publisher_score": 91.84
+    },
+    {
+      "publisher": "CD Projekt RED",
+      "title_count": 2,
+      "titles": [
+        "Cyberpunk 2077",
+        "The Witcher 3"
+      ],
+      "avg_review_score": 91.5,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 80.39,
+      "publisher_score": 91.83
+    },
+    {
+      "publisher": "Motion Twin",
+      "title_count": 1,
+      "titles": [
+        "Dead Cells"
+      ],
+      "avg_review_score": 91.0,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 80.46,
+      "publisher_score": 91.59
+    },
+    {
+      "publisher": "Gearbox Publishing",
+      "title_count": 1,
+      "titles": [
+        "Risk of Rain 2"
+      ],
+      "avg_review_score": 90.0,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 80.64,
+      "publisher_score": 91.13
+    },
+    {
+      "publisher": "Bethesda Softworks",
+      "title_count": 1,
+      "titles": [
+        "DOOM Eternal"
+      ],
+      "avg_review_score": 90.0,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 80.62,
+      "publisher_score": 91.12
+    },
+    {
+      "publisher": "Re-Logic",
+      "title_count": 1,
+      "titles": [
+        "Terraria"
+      ],
+      "avg_review_score": 98.0,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 59.66,
+      "publisher_score": 90.93
+    },
+    {
+      "publisher": "MINTROCKET",
+      "title_count": 1,
+      "titles": [
+        "Dave the Diver"
+      ],
+      "avg_review_score": 93.0,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 70.47,
+      "publisher_score": 90.59
+    },
+    {
+      "publisher": "Capcom",
+      "title_count": 1,
+      "titles": [
+        "Monster Hunter: World"
+      ],
+      "avg_review_score": 88.0,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 81.09,
+      "publisher_score": 90.22
+    },
+    {
+      "publisher": "Activision",
+      "title_count": 1,
+      "titles": [
+        "Sekiro: Shadows Die Twice"
+      ],
+      "avg_review_score": 91.0,
+      "positive_title_rate": 100.0,
+      "avg_deal_score": 69.52,
+      "publisher_score": 89.4
+    }
+  ],
+  "promotions": {
+    "deep_discounts": [
+      {
+        "app_id": 115000,
+        "title": "Portal 2",
+        "type": "game",
+        "current_price_usd": 0.99,
+        "original_price_usd": 9.99,
+        "discount_percent": 90,
+        "is_free": false,
+        "release_date": "Nov 13, 2021",
+        "developers": [
+          "Valve"
+        ],
+        "publishers": [
+          "Valve"
+        ],
+        "genres": [
+          "Racing",
+          "Action"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Crafting",
+          "Souls-like",
+          "Co-op",
+          "Relaxing"
+        ],
+        "review_score": 99.0,
+        "review_count": 198000,
+        "review_summary": "",
+        "metacritic_score": 92,
+        "owners_estimate": "1,584,000-2,376,000",
+        "avg_playtime_forever": 217,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/115000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/115000",
+        "fetched_at": "2026-03-13T16:57:32.966940",
+        "deal_score": 93.79,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 107000,
+        "title": "Disco Elysium",
+        "type": "game",
+        "current_price_usd": 7.99,
+        "original_price_usd": 39.99,
+        "discount_percent": 80,
+        "is_free": false,
+        "release_date": "Nov 22, 2015",
+        "developers": [
+          "ZA/UM"
+        ],
+        "publishers": [
+          "ZA/UM"
+        ],
+        "genres": [
+          "Indie",
+          "RPG"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Difficult",
+          "Co-op",
+          "Multiplayer",
+          "Pixel Art"
+        ],
+        "review_score": 92.0,
+        "review_count": 78000,
+        "review_summary": "",
+        "metacritic_score": 87,
+        "owners_estimate": "624,000-936,000",
+        "avg_playtime_forever": 384,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/107000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/107000",
+        "fetched_at": "2026-03-13T16:57:32.966820",
+        "deal_score": 82.85,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 114000,
+        "title": "DOOM Eternal",
+        "type": "game",
+        "current_price_usd": 11.99,
+        "original_price_usd": 59.99,
+        "discount_percent": 80,
+        "is_free": false,
+        "release_date": "Nov 28, 2015",
+        "developers": [
+          "id Software"
+        ],
+        "publishers": [
+          "Bethesda Softworks"
+        ],
+        "genres": [
+          "RPG",
+          "Puzzle"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Roguelike",
+          "Story Rich",
+          "Funny",
+          "Relaxing"
+        ],
+        "review_score": 90.0,
+        "review_count": 72000,
+        "review_summary": "",
+        "metacritic_score": 84,
+        "owners_estimate": "576,000-864,000",
+        "avg_playtime_forever": 165,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/114000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/114000",
+        "fetched_at": "2026-03-13T16:57:32.966928",
+        "deal_score": 80.62,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 116000,
+        "title": "The Witcher 3",
+        "type": "game",
+        "current_price_usd": 7.99,
+        "original_price_usd": 39.99,
+        "discount_percent": 80,
+        "is_free": false,
+        "release_date": "Nov 25, 2023",
+        "developers": [
+          "CD Projekt RED"
+        ],
+        "publishers": [
+          "CD Projekt RED"
+        ],
+        "genres": [
+          "Simulation",
+          "Simulation"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Difficult",
+          "Story Rich",
+          "Turn-Based",
+          "Multiplayer"
+        ],
+        "review_score": 96.0,
+        "review_count": 260000,
+        "review_summary": "",
+        "metacritic_score": 91,
+        "owners_estimate": "2,080,000-3,120,000",
+        "avg_playtime_forever": 261,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/116000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/116000",
+        "fetched_at": "2026-03-13T16:57:32.966952",
+        "deal_score": 85.76,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 119000,
+        "title": "INSIDE",
+        "type": "game",
+        "current_price_usd": 3.99,
+        "original_price_usd": 19.99,
+        "discount_percent": 80,
+        "is_free": false,
+        "release_date": "Nov 20, 2015",
+        "developers": [
+          "Playdead"
+        ],
+        "publishers": [
+          "Playdead"
+        ],
+        "genres": [
+          "Adventure",
+          "Simulation"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Crafting",
+          "Open World",
+          "Multiplayer",
+          "Turn-Based"
+        ],
+        "review_score": 93.0,
+        "review_count": 65000,
+        "review_summary": "",
+        "metacritic_score": 90,
+        "owners_estimate": "520,000-780,000",
+        "avg_playtime_forever": 159,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/119000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/119000",
+        "fetched_at": "2026-03-13T16:57:32.966988",
+        "deal_score": 85.2,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 100000,
+        "title": "Hades",
+        "type": "game",
+        "current_price_usd": 14.99,
+        "original_price_usd": 24.99,
+        "discount_percent": 75,
+        "is_free": false,
+        "release_date": "Nov 1, 2016",
+        "developers": [
+          "Supergiant Games"
+        ],
+        "publishers": [
+          "Supergiant Games"
+        ],
+        "genres": [
+          "Simulation",
+          "RPG"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Pixel Art",
+          "Funny",
+          "Roguelike",
+          "Atmospheric"
+        ],
+        "review_score": 96.0,
+        "review_count": 220000,
+        "review_summary": "",
+        "metacritic_score": 89,
+        "owners_estimate": "1,760,000-2,640,000",
+        "avg_playtime_forever": 658,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/100000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/100000",
+        "fetched_at": "2026-03-13T16:57:32.966689",
+        "deal_score": 82.62,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 109000,
+        "title": "Monster Hunter: World",
+        "type": "game",
+        "current_price_usd": 9.99,
+        "original_price_usd": 39.99,
+        "discount_percent": 75,
+        "is_free": false,
+        "release_date": "Nov 20, 2016",
+        "developers": [
+          "Capcom"
+        ],
+        "publishers": [
+          "Capcom"
+        ],
+        "genres": [
+          "Strategy",
+          "Horror"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Souls-like",
+          "Atmospheric",
+          "Pixel Art",
+          "Roguelike"
+        ],
+        "review_score": 88.0,
+        "review_count": 290000,
+        "review_summary": "",
+        "metacritic_score": 83,
+        "owners_estimate": "2,320,000-3,480,000",
+        "avg_playtime_forever": 376,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/109000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/109000",
+        "fetched_at": "2026-03-13T16:57:32.966845",
+        "deal_score": 81.09,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 113000,
+        "title": "Risk of Rain 2",
+        "type": "game",
+        "current_price_usd": 9.99,
+        "original_price_usd": 24.99,
+        "discount_percent": 75,
+        "is_free": false,
+        "release_date": "Nov 14, 2024",
+        "developers": [
+          "Hopoo Games"
+        ],
+        "publishers": [
+          "Gearbox Publishing"
+        ],
+        "genres": [
+          "Racing",
+          "Sports"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Survival",
+          "Turn-Based",
+          "Pixel Art",
+          "Roguelike"
+        ],
+        "review_score": 90.0,
+        "review_count": 92000,
+        "review_summary": "",
+        "metacritic_score": 85,
+        "owners_estimate": "736,000-1,104,000",
+        "avg_playtime_forever": 193,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/113000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/113000",
+        "fetched_at": "2026-03-13T16:57:32.966906",
+        "deal_score": 80.64,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 121000,
+        "title": "Subnautica",
+        "type": "game",
+        "current_price_usd": 7.49,
+        "original_price_usd": 29.99,
+        "discount_percent": 75,
+        "is_free": false,
+        "release_date": "Nov 22, 2017",
+        "developers": [
+          "Unknown Worlds"
+        ],
+        "publishers": [
+          "Unknown Worlds"
+        ],
+        "genres": [
+          "Horror",
+          "Racing"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Souls-like",
+          "Roguelike",
+          "Co-op",
+          "Funny"
+        ],
+        "review_score": 92.0,
+        "review_count": 120000,
+        "review_summary": "",
+        "metacritic_score": 87,
+        "owners_estimate": "960,000-1,440,000",
+        "avg_playtime_forever": 316,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/121000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/121000",
+        "fetched_at": "2026-03-13T16:57:32.967015",
+        "deal_score": 82.67,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 118000,
+        "title": "Dead Cells",
+        "type": "game",
+        "current_price_usd": 8.99,
+        "original_price_usd": 24.99,
+        "discount_percent": 70,
+        "is_free": false,
+        "release_date": "Nov 27, 2019",
+        "developers": [
+          "Motion Twin"
+        ],
+        "publishers": [
+          "Motion Twin"
+        ],
+        "genres": [
+          "Sports",
+          "Strategy"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "2D",
+          "Pixel Art",
+          "Roguelike",
+          "Turn-Based"
+        ],
+        "review_score": 91.0,
+        "review_count": 88000,
+        "review_summary": "",
+        "metacritic_score": 85,
+        "owners_estimate": "704,000-1,056,000",
+        "avg_playtime_forever": 643,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/118000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/118000",
+        "fetched_at": "2026-03-13T16:57:32.966976",
+        "deal_score": 80.46,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      }
+    ],
+    "high_rated_on_sale": [
+      {
+        "app_id": 115000,
+        "title": "Portal 2",
+        "type": "game",
+        "current_price_usd": 0.99,
+        "original_price_usd": 9.99,
+        "discount_percent": 90,
+        "is_free": false,
+        "release_date": "Nov 13, 2021",
+        "developers": [
+          "Valve"
+        ],
+        "publishers": [
+          "Valve"
+        ],
+        "genres": [
+          "Racing",
+          "Action"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Crafting",
+          "Souls-like",
+          "Co-op",
+          "Relaxing"
+        ],
+        "review_score": 99.0,
+        "review_count": 198000,
+        "review_summary": "",
+        "metacritic_score": 92,
+        "owners_estimate": "1,584,000-2,376,000",
+        "avg_playtime_forever": 217,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/115000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/115000",
+        "fetched_at": "2026-03-13T16:57:32.966940",
+        "deal_score": 93.79,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 116000,
+        "title": "The Witcher 3",
+        "type": "game",
+        "current_price_usd": 7.99,
+        "original_price_usd": 39.99,
+        "discount_percent": 80,
+        "is_free": false,
+        "release_date": "Nov 25, 2023",
+        "developers": [
+          "CD Projekt RED"
+        ],
+        "publishers": [
+          "CD Projekt RED"
+        ],
+        "genres": [
+          "Simulation",
+          "Simulation"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Difficult",
+          "Story Rich",
+          "Turn-Based",
+          "Multiplayer"
+        ],
+        "review_score": 96.0,
+        "review_count": 260000,
+        "review_summary": "",
+        "metacritic_score": 91,
+        "owners_estimate": "2,080,000-3,120,000",
+        "avg_playtime_forever": 261,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/116000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/116000",
+        "fetched_at": "2026-03-13T16:57:32.966952",
+        "deal_score": 85.76,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 119000,
+        "title": "INSIDE",
+        "type": "game",
+        "current_price_usd": 3.99,
+        "original_price_usd": 19.99,
+        "discount_percent": 80,
+        "is_free": false,
+        "release_date": "Nov 20, 2015",
+        "developers": [
+          "Playdead"
+        ],
+        "publishers": [
+          "Playdead"
+        ],
+        "genres": [
+          "Adventure",
+          "Simulation"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Crafting",
+          "Open World",
+          "Multiplayer",
+          "Turn-Based"
+        ],
+        "review_score": 93.0,
+        "review_count": 65000,
+        "review_summary": "",
+        "metacritic_score": 90,
+        "owners_estimate": "520,000-780,000",
+        "avg_playtime_forever": 159,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/119000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/119000",
+        "fetched_at": "2026-03-13T16:57:32.966988",
+        "deal_score": 85.2,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 107000,
+        "title": "Disco Elysium",
+        "type": "game",
+        "current_price_usd": 7.99,
+        "original_price_usd": 39.99,
+        "discount_percent": 80,
+        "is_free": false,
+        "release_date": "Nov 22, 2015",
+        "developers": [
+          "ZA/UM"
+        ],
+        "publishers": [
+          "ZA/UM"
+        ],
+        "genres": [
+          "Indie",
+          "RPG"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Difficult",
+          "Co-op",
+          "Multiplayer",
+          "Pixel Art"
+        ],
+        "review_score": 92.0,
+        "review_count": 78000,
+        "review_summary": "",
+        "metacritic_score": 87,
+        "owners_estimate": "624,000-936,000",
+        "avg_playtime_forever": 384,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/107000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/107000",
+        "fetched_at": "2026-03-13T16:57:32.966820",
+        "deal_score": 82.85,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 121000,
+        "title": "Subnautica",
+        "type": "game",
+        "current_price_usd": 7.49,
+        "original_price_usd": 29.99,
+        "discount_percent": 75,
+        "is_free": false,
+        "release_date": "Nov 22, 2017",
+        "developers": [
+          "Unknown Worlds"
+        ],
+        "publishers": [
+          "Unknown Worlds"
+        ],
+        "genres": [
+          "Horror",
+          "Racing"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Souls-like",
+          "Roguelike",
+          "Co-op",
+          "Funny"
+        ],
+        "review_score": 92.0,
+        "review_count": 120000,
+        "review_summary": "",
+        "metacritic_score": 87,
+        "owners_estimate": "960,000-1,440,000",
+        "avg_playtime_forever": 316,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/121000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/121000",
+        "fetched_at": "2026-03-13T16:57:32.967015",
+        "deal_score": 82.67,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 100000,
+        "title": "Hades",
+        "type": "game",
+        "current_price_usd": 14.99,
+        "original_price_usd": 24.99,
+        "discount_percent": 75,
+        "is_free": false,
+        "release_date": "Nov 1, 2016",
+        "developers": [
+          "Supergiant Games"
+        ],
+        "publishers": [
+          "Supergiant Games"
+        ],
+        "genres": [
+          "Simulation",
+          "RPG"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Pixel Art",
+          "Funny",
+          "Roguelike",
+          "Atmospheric"
+        ],
+        "review_score": 96.0,
+        "review_count": 220000,
+        "review_summary": "",
+        "metacritic_score": 89,
+        "owners_estimate": "1,760,000-2,640,000",
+        "avg_playtime_forever": 658,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/100000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/100000",
+        "fetched_at": "2026-03-13T16:57:32.966689",
+        "deal_score": 82.62,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 104000,
+        "title": "Hollow Knight",
+        "type": "game",
+        "current_price_usd": 7.49,
+        "original_price_usd": 14.99,
+        "discount_percent": 50,
+        "is_free": false,
+        "release_date": "Nov 7, 2017",
+        "developers": [
+          "Team Cherry"
+        ],
+        "publishers": [
+          "Team Cherry"
+        ],
+        "genres": [
+          "Adventure",
+          "Adventure"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Multiplayer",
+          "Funny",
+          "Survival",
+          "Relaxing"
+        ],
+        "review_score": 98.0,
+        "review_count": 250000,
+        "review_summary": "",
+        "metacritic_score": 90,
+        "owners_estimate": "2,000,000-3,000,000",
+        "avg_playtime_forever": 452,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/104000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/104000",
+        "fetched_at": "2026-03-13T16:57:32.966781",
+        "deal_score": 81.1,
+        "is_high_value": true,
+        "promotion_type": "high_rated_sale"
+      },
+      {
+        "app_id": 109000,
+        "title": "Monster Hunter: World",
+        "type": "game",
+        "current_price_usd": 9.99,
+        "original_price_usd": 39.99,
+        "discount_percent": 75,
+        "is_free": false,
+        "release_date": "Nov 20, 2016",
+        "developers": [
+          "Capcom"
+        ],
+        "publishers": [
+          "Capcom"
+        ],
+        "genres": [
+          "Strategy",
+          "Horror"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Souls-like",
+          "Atmospheric",
+          "Pixel Art",
+          "Roguelike"
+        ],
+        "review_score": 88.0,
+        "review_count": 290000,
+        "review_summary": "",
+        "metacritic_score": 83,
+        "owners_estimate": "2,320,000-3,480,000",
+        "avg_playtime_forever": 376,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/109000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/109000",
+        "fetched_at": "2026-03-13T16:57:32.966845",
+        "deal_score": 81.09,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 113000,
+        "title": "Risk of Rain 2",
+        "type": "game",
+        "current_price_usd": 9.99,
+        "original_price_usd": 24.99,
+        "discount_percent": 75,
+        "is_free": false,
+        "release_date": "Nov 14, 2024",
+        "developers": [
+          "Hopoo Games"
+        ],
+        "publishers": [
+          "Gearbox Publishing"
+        ],
+        "genres": [
+          "Racing",
+          "Sports"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Survival",
+          "Turn-Based",
+          "Pixel Art",
+          "Roguelike"
+        ],
+        "review_score": 90.0,
+        "review_count": 92000,
+        "review_summary": "",
+        "metacritic_score": 85,
+        "owners_estimate": "736,000-1,104,000",
+        "avg_playtime_forever": 193,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/113000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/113000",
+        "fetched_at": "2026-03-13T16:57:32.966906",
+        "deal_score": 80.64,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 114000,
+        "title": "DOOM Eternal",
+        "type": "game",
+        "current_price_usd": 11.99,
+        "original_price_usd": 59.99,
+        "discount_percent": 80,
+        "is_free": false,
+        "release_date": "Nov 28, 2015",
+        "developers": [
+          "id Software"
+        ],
+        "publishers": [
+          "Bethesda Softworks"
+        ],
+        "genres": [
+          "RPG",
+          "Puzzle"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Roguelike",
+          "Story Rich",
+          "Funny",
+          "Relaxing"
+        ],
+        "review_score": 90.0,
+        "review_count": 72000,
+        "review_summary": "",
+        "metacritic_score": 84,
+        "owners_estimate": "576,000-864,000",
+        "avg_playtime_forever": 165,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/114000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/114000",
+        "fetched_at": "2026-03-13T16:57:32.966928",
+        "deal_score": 80.62,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 118000,
+        "title": "Dead Cells",
+        "type": "game",
+        "current_price_usd": 8.99,
+        "original_price_usd": 24.99,
+        "discount_percent": 70,
+        "is_free": false,
+        "release_date": "Nov 27, 2019",
+        "developers": [
+          "Motion Twin"
+        ],
+        "publishers": [
+          "Motion Twin"
+        ],
+        "genres": [
+          "Sports",
+          "Strategy"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "2D",
+          "Pixel Art",
+          "Roguelike",
+          "Turn-Based"
+        ],
+        "review_score": 91.0,
+        "review_count": 88000,
+        "review_summary": "",
+        "metacritic_score": 85,
+        "owners_estimate": "704,000-1,056,000",
+        "avg_playtime_forever": 643,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/118000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/118000",
+        "fetched_at": "2026-03-13T16:57:32.966976",
+        "deal_score": 80.46,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 111000,
+        "title": "Celeste",
+        "type": "game",
+        "current_price_usd": 9.99,
+        "original_price_usd": 19.99,
+        "discount_percent": 50,
+        "is_free": false,
+        "release_date": "Nov 13, 2020",
+        "developers": [
+          "Maddy Thorson"
+        ],
+        "publishers": [
+          "Maddy Thorson"
+        ],
+        "genres": [
+          "Simulation",
+          "Adventure"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Multiplayer",
+          "Pixel Art",
+          "2D",
+          "Atmospheric"
+        ],
+        "review_score": 97.0,
+        "review_count": 115000,
+        "review_summary": "",
+        "metacritic_score": 94,
+        "owners_estimate": "920,000-1,380,000",
+        "avg_playtime_forever": 771,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/111000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/111000",
+        "fetched_at": "2026-03-13T16:57:32.966882",
+        "deal_score": 78.92,
+        "is_high_value": true,
+        "promotion_type": "high_rated_sale"
+      },
+      {
+        "app_id": 120000,
+        "title": "Slay the Spire",
+        "type": "game",
+        "current_price_usd": 12.49,
+        "original_price_usd": 24.99,
+        "discount_percent": 50,
+        "is_free": false,
+        "release_date": "Nov 19, 2018",
+        "developers": [
+          "MegaCrit"
+        ],
+        "publishers": [
+          "Humble Games"
+        ],
+        "genres": [
+          "RPG",
+          "Sports"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Multiplayer",
+          "Atmospheric",
+          "Crafting",
+          "Funny"
+        ],
+        "review_score": 95.0,
+        "review_count": 142000,
+        "review_summary": "",
+        "metacritic_score": 87,
+        "owners_estimate": "1,136,000-1,704,000",
+        "avg_playtime_forever": 228,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/120000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/120000",
+        "fetched_at": "2026-03-13T16:57:32.967000",
+        "deal_score": 77.6,
+        "is_high_value": true,
+        "promotion_type": "high_rated_sale"
+      },
+      {
+        "app_id": 108000,
+        "title": "Divinity: Original Sin 2",
+        "type": "game",
+        "current_price_usd": 17.99,
+        "original_price_usd": 44.99,
+        "discount_percent": 60,
+        "is_free": false,
+        "release_date": "Nov 21, 2022",
+        "developers": [
+          "Larian Studios"
+        ],
+        "publishers": [
+          "Larian Studios"
+        ],
+        "genres": [
+          "Adventure",
+          "Simulation"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Roguelike",
+          "Turn-Based",
+          "Relaxing",
+          "Pixel Art"
+        ],
+        "review_score": 93.0,
+        "review_count": 110000,
+        "review_summary": "",
+        "metacritic_score": 86,
+        "owners_estimate": "880,000-1,320,000",
+        "avg_playtime_forever": 799,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/108000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/108000",
+        "fetched_at": "2026-03-13T16:57:32.966832",
+        "deal_score": 77.3,
+        "is_high_value": true,
+        "promotion_type": "high_rated_sale"
+      },
+      {
+        "app_id": 105000,
+        "title": "Stardew Valley",
+        "type": "game",
+        "current_price_usd": 10.04,
+        "original_price_usd": 14.99,
+        "discount_percent": 33,
+        "is_free": false,
+        "release_date": "Nov 9, 2024",
+        "developers": [
+          "ConcernedApe"
+        ],
+        "publishers": [
+          "ConcernedApe"
+        ],
+        "genres": [
+          "Action",
+          "Puzzle"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Atmospheric",
+          "Crafting",
+          "Souls-like",
+          "Multiplayer"
+        ],
+        "review_score": 98.0,
+        "review_count": 320000,
+        "review_summary": "",
+        "metacritic_score": 96,
+        "owners_estimate": "2,560,000-3,840,000",
+        "avg_playtime_forever": 665,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/105000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/105000",
+        "fetched_at": "2026-03-13T16:57:32.966794",
+        "deal_score": 76.43,
+        "is_high_value": false,
+        "promotion_type": "regular_sale"
+      },
+      {
+        "app_id": 102000,
+        "title": "Cyberpunk 2077",
+        "type": "game",
+        "current_price_usd": 23.99,
+        "original_price_usd": 59.99,
+        "discount_percent": 60,
+        "is_free": false,
+        "release_date": "Nov 18, 2015",
+        "developers": [
+          "CD Projekt RED"
+        ],
+        "publishers": [
+          "CD Projekt RED"
+        ],
+        "genres": [
+          "Indie",
+          "Puzzle"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Atmospheric",
+          "Story Rich",
+          "Funny",
+          "Souls-like"
+        ],
+        "review_score": 87.0,
+        "review_count": 310000,
+        "review_summary": "",
+        "metacritic_score": 84,
+        "owners_estimate": "2,480,000-3,720,000",
+        "avg_playtime_forever": 559,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/102000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/102000",
+        "fetched_at": "2026-03-13T16:57:32.966752",
+        "deal_score": 75.02,
+        "is_high_value": true,
+        "promotion_type": "high_rated_sale"
+      },
+      {
+        "app_id": 106000,
+        "title": "Deep Rock Galactic",
+        "type": "game",
+        "current_price_usd": 17.99,
+        "original_price_usd": 29.99,
+        "discount_percent": 40,
+        "is_free": false,
+        "release_date": "Nov 27, 2019",
+        "developers": [
+          "Ghost Ship Games"
+        ],
+        "publishers": [
+          "Coffee Stain Studios"
+        ],
+        "genres": [
+          "Racing",
+          "Indie"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Funny",
+          "Relaxing",
+          "Turn-Based",
+          "2D"
+        ],
+        "review_score": 97.0,
+        "review_count": 95000,
+        "review_summary": "",
+        "metacritic_score": 90,
+        "owners_estimate": "760,000-1,140,000",
+        "avg_playtime_forever": 171,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/106000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/106000",
+        "fetched_at": "2026-03-13T16:57:32.966807",
+        "deal_score": 74.48,
+        "is_high_value": true,
+        "promotion_type": "regular_sale"
+      },
+      {
+        "app_id": 127000,
+        "title": "Outer Wilds",
+        "type": "game",
+        "current_price_usd": 17.99,
+        "original_price_usd": 29.99,
+        "discount_percent": 40,
+        "is_free": false,
+        "release_date": "Nov 12, 2021",
+        "developers": [
+          "Mobius Digital"
+        ],
+        "publishers": [
+          "Annapurna Interactive"
+        ],
+        "genres": [
+          "Puzzle",
+          "RPG"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Survival",
+          "Crafting",
+          "Atmospheric",
+          "Open World"
+        ],
+        "review_score": 95.0,
+        "review_count": 62000,
+        "review_summary": "",
+        "metacritic_score": 93,
+        "owners_estimate": "496,000-744,000",
+        "avg_playtime_forever": 512,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/127000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/127000",
+        "fetched_at": "2026-03-13T16:57:32.967116",
+        "deal_score": 73.21,
+        "is_high_value": true,
+        "promotion_type": "regular_sale"
+      },
+      {
+        "app_id": 128000,
+        "title": "Dave the Diver",
+        "type": "game",
+        "current_price_usd": 19.99,
+        "original_price_usd": 29.99,
+        "discount_percent": 33,
+        "is_free": false,
+        "release_date": "Nov 26, 2020",
+        "developers": [
+          "MINTROCKET"
+        ],
+        "publishers": [
+          "MINTROCKET"
+        ],
+        "genres": [
+          "RPG",
+          "Horror"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Pixel Art",
+          "Funny",
+          "Relaxing",
+          "Souls-like"
+        ],
+        "review_score": 93.0,
+        "review_count": 72000,
+        "review_summary": "",
+        "metacritic_score": 90,
+        "owners_estimate": "576,000-864,000",
+        "avg_playtime_forever": 532,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/128000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/128000",
+        "fetched_at": "2026-03-13T16:57:32.967133",
+        "deal_score": 70.47,
+        "is_high_value": false,
+        "promotion_type": "regular_sale"
+      },
+      {
+        "app_id": 126000,
+        "title": "No Man's Sky",
+        "type": "game",
+        "current_price_usd": 29.99,
+        "original_price_usd": 59.99,
+        "discount_percent": 50,
+        "is_free": false,
+        "release_date": "Nov 19, 2024",
+        "developers": [
+          "Hello Games"
+        ],
+        "publishers": [
+          "Hello Games"
+        ],
+        "genres": [
+          "Horror",
+          "Indie"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Pixel Art",
+          "Difficult",
+          "Crafting",
+          "Survival"
+        ],
+        "review_score": 85.0,
+        "review_count": 95000,
+        "review_summary": "",
+        "metacritic_score": 83,
+        "owners_estimate": "760,000-1,140,000",
+        "avg_playtime_forever": 199,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/126000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/126000",
+        "fetched_at": "2026-03-13T16:57:32.967096",
+        "deal_score": 70.13,
+        "is_high_value": true,
+        "promotion_type": "high_rated_sale"
+      }
+    ],
+    "best_value_deals": [
+      {
+        "app_id": 115000,
+        "title": "Portal 2",
+        "type": "game",
+        "current_price_usd": 0.99,
+        "original_price_usd": 9.99,
+        "discount_percent": 90,
+        "is_free": false,
+        "release_date": "Nov 13, 2021",
+        "developers": [
+          "Valve"
+        ],
+        "publishers": [
+          "Valve"
+        ],
+        "genres": [
+          "Racing",
+          "Action"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Crafting",
+          "Souls-like",
+          "Co-op",
+          "Relaxing"
+        ],
+        "review_score": 99.0,
+        "review_count": 198000,
+        "review_summary": "",
+        "metacritic_score": 92,
+        "owners_estimate": "1,584,000-2,376,000",
+        "avg_playtime_forever": 217,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/115000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/115000",
+        "fetched_at": "2026-03-13T16:57:32.966940",
+        "deal_score": 93.79,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 116000,
+        "title": "The Witcher 3",
+        "type": "game",
+        "current_price_usd": 7.99,
+        "original_price_usd": 39.99,
+        "discount_percent": 80,
+        "is_free": false,
+        "release_date": "Nov 25, 2023",
+        "developers": [
+          "CD Projekt RED"
+        ],
+        "publishers": [
+          "CD Projekt RED"
+        ],
+        "genres": [
+          "Simulation",
+          "Simulation"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Difficult",
+          "Story Rich",
+          "Turn-Based",
+          "Multiplayer"
+        ],
+        "review_score": 96.0,
+        "review_count": 260000,
+        "review_summary": "",
+        "metacritic_score": 91,
+        "owners_estimate": "2,080,000-3,120,000",
+        "avg_playtime_forever": 261,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/116000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/116000",
+        "fetched_at": "2026-03-13T16:57:32.966952",
+        "deal_score": 85.76,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 119000,
+        "title": "INSIDE",
+        "type": "game",
+        "current_price_usd": 3.99,
+        "original_price_usd": 19.99,
+        "discount_percent": 80,
+        "is_free": false,
+        "release_date": "Nov 20, 2015",
+        "developers": [
+          "Playdead"
+        ],
+        "publishers": [
+          "Playdead"
+        ],
+        "genres": [
+          "Adventure",
+          "Simulation"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Crafting",
+          "Open World",
+          "Multiplayer",
+          "Turn-Based"
+        ],
+        "review_score": 93.0,
+        "review_count": 65000,
+        "review_summary": "",
+        "metacritic_score": 90,
+        "owners_estimate": "520,000-780,000",
+        "avg_playtime_forever": 159,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/119000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/119000",
+        "fetched_at": "2026-03-13T16:57:32.966988",
+        "deal_score": 85.2,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 107000,
+        "title": "Disco Elysium",
+        "type": "game",
+        "current_price_usd": 7.99,
+        "original_price_usd": 39.99,
+        "discount_percent": 80,
+        "is_free": false,
+        "release_date": "Nov 22, 2015",
+        "developers": [
+          "ZA/UM"
+        ],
+        "publishers": [
+          "ZA/UM"
+        ],
+        "genres": [
+          "Indie",
+          "RPG"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Difficult",
+          "Co-op",
+          "Multiplayer",
+          "Pixel Art"
+        ],
+        "review_score": 92.0,
+        "review_count": 78000,
+        "review_summary": "",
+        "metacritic_score": 87,
+        "owners_estimate": "624,000-936,000",
+        "avg_playtime_forever": 384,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/107000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/107000",
+        "fetched_at": "2026-03-13T16:57:32.966820",
+        "deal_score": 82.85,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 121000,
+        "title": "Subnautica",
+        "type": "game",
+        "current_price_usd": 7.49,
+        "original_price_usd": 29.99,
+        "discount_percent": 75,
+        "is_free": false,
+        "release_date": "Nov 22, 2017",
+        "developers": [
+          "Unknown Worlds"
+        ],
+        "publishers": [
+          "Unknown Worlds"
+        ],
+        "genres": [
+          "Horror",
+          "Racing"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Souls-like",
+          "Roguelike",
+          "Co-op",
+          "Funny"
+        ],
+        "review_score": 92.0,
+        "review_count": 120000,
+        "review_summary": "",
+        "metacritic_score": 87,
+        "owners_estimate": "960,000-1,440,000",
+        "avg_playtime_forever": 316,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/121000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/121000",
+        "fetched_at": "2026-03-13T16:57:32.967015",
+        "deal_score": 82.67,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 100000,
+        "title": "Hades",
+        "type": "game",
+        "current_price_usd": 14.99,
+        "original_price_usd": 24.99,
+        "discount_percent": 75,
+        "is_free": false,
+        "release_date": "Nov 1, 2016",
+        "developers": [
+          "Supergiant Games"
+        ],
+        "publishers": [
+          "Supergiant Games"
+        ],
+        "genres": [
+          "Simulation",
+          "RPG"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Pixel Art",
+          "Funny",
+          "Roguelike",
+          "Atmospheric"
+        ],
+        "review_score": 96.0,
+        "review_count": 220000,
+        "review_summary": "",
+        "metacritic_score": 89,
+        "owners_estimate": "1,760,000-2,640,000",
+        "avg_playtime_forever": 658,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/100000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/100000",
+        "fetched_at": "2026-03-13T16:57:32.966689",
+        "deal_score": 82.62,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 104000,
+        "title": "Hollow Knight",
+        "type": "game",
+        "current_price_usd": 7.49,
+        "original_price_usd": 14.99,
+        "discount_percent": 50,
+        "is_free": false,
+        "release_date": "Nov 7, 2017",
+        "developers": [
+          "Team Cherry"
+        ],
+        "publishers": [
+          "Team Cherry"
+        ],
+        "genres": [
+          "Adventure",
+          "Adventure"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Multiplayer",
+          "Funny",
+          "Survival",
+          "Relaxing"
+        ],
+        "review_score": 98.0,
+        "review_count": 250000,
+        "review_summary": "",
+        "metacritic_score": 90,
+        "owners_estimate": "2,000,000-3,000,000",
+        "avg_playtime_forever": 452,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/104000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/104000",
+        "fetched_at": "2026-03-13T16:57:32.966781",
+        "deal_score": 81.1,
+        "is_high_value": true,
+        "promotion_type": "high_rated_sale"
+      },
+      {
+        "app_id": 109000,
+        "title": "Monster Hunter: World",
+        "type": "game",
+        "current_price_usd": 9.99,
+        "original_price_usd": 39.99,
+        "discount_percent": 75,
+        "is_free": false,
+        "release_date": "Nov 20, 2016",
+        "developers": [
+          "Capcom"
+        ],
+        "publishers": [
+          "Capcom"
+        ],
+        "genres": [
+          "Strategy",
+          "Horror"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Souls-like",
+          "Atmospheric",
+          "Pixel Art",
+          "Roguelike"
+        ],
+        "review_score": 88.0,
+        "review_count": 290000,
+        "review_summary": "",
+        "metacritic_score": 83,
+        "owners_estimate": "2,320,000-3,480,000",
+        "avg_playtime_forever": 376,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/109000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/109000",
+        "fetched_at": "2026-03-13T16:57:32.966845",
+        "deal_score": 81.09,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 113000,
+        "title": "Risk of Rain 2",
+        "type": "game",
+        "current_price_usd": 9.99,
+        "original_price_usd": 24.99,
+        "discount_percent": 75,
+        "is_free": false,
+        "release_date": "Nov 14, 2024",
+        "developers": [
+          "Hopoo Games"
+        ],
+        "publishers": [
+          "Gearbox Publishing"
+        ],
+        "genres": [
+          "Racing",
+          "Sports"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Survival",
+          "Turn-Based",
+          "Pixel Art",
+          "Roguelike"
+        ],
+        "review_score": 90.0,
+        "review_count": 92000,
+        "review_summary": "",
+        "metacritic_score": 85,
+        "owners_estimate": "736,000-1,104,000",
+        "avg_playtime_forever": 193,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/113000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/113000",
+        "fetched_at": "2026-03-13T16:57:32.966906",
+        "deal_score": 80.64,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 114000,
+        "title": "DOOM Eternal",
+        "type": "game",
+        "current_price_usd": 11.99,
+        "original_price_usd": 59.99,
+        "discount_percent": 80,
+        "is_free": false,
+        "release_date": "Nov 28, 2015",
+        "developers": [
+          "id Software"
+        ],
+        "publishers": [
+          "Bethesda Softworks"
+        ],
+        "genres": [
+          "RPG",
+          "Puzzle"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Roguelike",
+          "Story Rich",
+          "Funny",
+          "Relaxing"
+        ],
+        "review_score": 90.0,
+        "review_count": 72000,
+        "review_summary": "",
+        "metacritic_score": 84,
+        "owners_estimate": "576,000-864,000",
+        "avg_playtime_forever": 165,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/114000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/114000",
+        "fetched_at": "2026-03-13T16:57:32.966928",
+        "deal_score": 80.62,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 118000,
+        "title": "Dead Cells",
+        "type": "game",
+        "current_price_usd": 8.99,
+        "original_price_usd": 24.99,
+        "discount_percent": 70,
+        "is_free": false,
+        "release_date": "Nov 27, 2019",
+        "developers": [
+          "Motion Twin"
+        ],
+        "publishers": [
+          "Motion Twin"
+        ],
+        "genres": [
+          "Sports",
+          "Strategy"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "2D",
+          "Pixel Art",
+          "Roguelike",
+          "Turn-Based"
+        ],
+        "review_score": 91.0,
+        "review_count": 88000,
+        "review_summary": "",
+        "metacritic_score": 85,
+        "owners_estimate": "704,000-1,056,000",
+        "avg_playtime_forever": 643,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/118000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/118000",
+        "fetched_at": "2026-03-13T16:57:32.966976",
+        "deal_score": 80.46,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 124000,
+        "title": "Among Us",
+        "type": "game",
+        "current_price_usd": 1.99,
+        "original_price_usd": 4.99,
+        "discount_percent": 60,
+        "is_free": false,
+        "release_date": "Nov 8, 2024",
+        "developers": [
+          "Innersloth"
+        ],
+        "publishers": [
+          "Innersloth"
+        ],
+        "genres": [
+          "Action",
+          "Indie"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Multiplayer",
+          "Atmospheric",
+          "Story Rich",
+          "Open World"
+        ],
+        "review_score": 78.0,
+        "review_count": 320000,
+        "review_summary": "",
+        "metacritic_score": 76,
+        "owners_estimate": "2,560,000-3,840,000",
+        "avg_playtime_forever": 132,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/124000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/124000",
+        "fetched_at": "2026-03-13T16:57:32.967056",
+        "deal_score": 79.2,
+        "is_high_value": false,
+        "promotion_type": "major_sale"
+      },
+      {
+        "app_id": 111000,
+        "title": "Celeste",
+        "type": "game",
+        "current_price_usd": 9.99,
+        "original_price_usd": 19.99,
+        "discount_percent": 50,
+        "is_free": false,
+        "release_date": "Nov 13, 2020",
+        "developers": [
+          "Maddy Thorson"
+        ],
+        "publishers": [
+          "Maddy Thorson"
+        ],
+        "genres": [
+          "Simulation",
+          "Adventure"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Multiplayer",
+          "Pixel Art",
+          "2D",
+          "Atmospheric"
+        ],
+        "review_score": 97.0,
+        "review_count": 115000,
+        "review_summary": "",
+        "metacritic_score": 94,
+        "owners_estimate": "920,000-1,380,000",
+        "avg_playtime_forever": 771,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/111000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/111000",
+        "fetched_at": "2026-03-13T16:57:32.966882",
+        "deal_score": 78.92,
+        "is_high_value": true,
+        "promotion_type": "high_rated_sale"
+      },
+      {
+        "app_id": 120000,
+        "title": "Slay the Spire",
+        "type": "game",
+        "current_price_usd": 12.49,
+        "original_price_usd": 24.99,
+        "discount_percent": 50,
+        "is_free": false,
+        "release_date": "Nov 19, 2018",
+        "developers": [
+          "MegaCrit"
+        ],
+        "publishers": [
+          "Humble Games"
+        ],
+        "genres": [
+          "RPG",
+          "Sports"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Multiplayer",
+          "Atmospheric",
+          "Crafting",
+          "Funny"
+        ],
+        "review_score": 95.0,
+        "review_count": 142000,
+        "review_summary": "",
+        "metacritic_score": 87,
+        "owners_estimate": "1,136,000-1,704,000",
+        "avg_playtime_forever": 228,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/120000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/120000",
+        "fetched_at": "2026-03-13T16:57:32.967000",
+        "deal_score": 77.6,
+        "is_high_value": true,
+        "promotion_type": "high_rated_sale"
+      },
+      {
+        "app_id": 108000,
+        "title": "Divinity: Original Sin 2",
+        "type": "game",
+        "current_price_usd": 17.99,
+        "original_price_usd": 44.99,
+        "discount_percent": 60,
+        "is_free": false,
+        "release_date": "Nov 21, 2022",
+        "developers": [
+          "Larian Studios"
+        ],
+        "publishers": [
+          "Larian Studios"
+        ],
+        "genres": [
+          "Adventure",
+          "Simulation"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Roguelike",
+          "Turn-Based",
+          "Relaxing",
+          "Pixel Art"
+        ],
+        "review_score": 93.0,
+        "review_count": 110000,
+        "review_summary": "",
+        "metacritic_score": 86,
+        "owners_estimate": "880,000-1,320,000",
+        "avg_playtime_forever": 799,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/108000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/108000",
+        "fetched_at": "2026-03-13T16:57:32.966832",
+        "deal_score": 77.3,
+        "is_high_value": true,
+        "promotion_type": "high_rated_sale"
+      },
+      {
+        "app_id": 105000,
+        "title": "Stardew Valley",
+        "type": "game",
+        "current_price_usd": 10.04,
+        "original_price_usd": 14.99,
+        "discount_percent": 33,
+        "is_free": false,
+        "release_date": "Nov 9, 2024",
+        "developers": [
+          "ConcernedApe"
+        ],
+        "publishers": [
+          "ConcernedApe"
+        ],
+        "genres": [
+          "Action",
+          "Puzzle"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Atmospheric",
+          "Crafting",
+          "Souls-like",
+          "Multiplayer"
+        ],
+        "review_score": 98.0,
+        "review_count": 320000,
+        "review_summary": "",
+        "metacritic_score": 96,
+        "owners_estimate": "2,560,000-3,840,000",
+        "avg_playtime_forever": 665,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/105000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/105000",
+        "fetched_at": "2026-03-13T16:57:32.966794",
+        "deal_score": 76.43,
+        "is_high_value": false,
+        "promotion_type": "regular_sale"
+      },
+      {
+        "app_id": 102000,
+        "title": "Cyberpunk 2077",
+        "type": "game",
+        "current_price_usd": 23.99,
+        "original_price_usd": 59.99,
+        "discount_percent": 60,
+        "is_free": false,
+        "release_date": "Nov 18, 2015",
+        "developers": [
+          "CD Projekt RED"
+        ],
+        "publishers": [
+          "CD Projekt RED"
+        ],
+        "genres": [
+          "Indie",
+          "Puzzle"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Atmospheric",
+          "Story Rich",
+          "Funny",
+          "Souls-like"
+        ],
+        "review_score": 87.0,
+        "review_count": 310000,
+        "review_summary": "",
+        "metacritic_score": 84,
+        "owners_estimate": "2,480,000-3,720,000",
+        "avg_playtime_forever": 559,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/102000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/102000",
+        "fetched_at": "2026-03-13T16:57:32.966752",
+        "deal_score": 75.02,
+        "is_high_value": true,
+        "promotion_type": "high_rated_sale"
+      },
+      {
+        "app_id": 106000,
+        "title": "Deep Rock Galactic",
+        "type": "game",
+        "current_price_usd": 17.99,
+        "original_price_usd": 29.99,
+        "discount_percent": 40,
+        "is_free": false,
+        "release_date": "Nov 27, 2019",
+        "developers": [
+          "Ghost Ship Games"
+        ],
+        "publishers": [
+          "Coffee Stain Studios"
+        ],
+        "genres": [
+          "Racing",
+          "Indie"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Funny",
+          "Relaxing",
+          "Turn-Based",
+          "2D"
+        ],
+        "review_score": 97.0,
+        "review_count": 95000,
+        "review_summary": "",
+        "metacritic_score": 90,
+        "owners_estimate": "760,000-1,140,000",
+        "avg_playtime_forever": 171,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/106000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/106000",
+        "fetched_at": "2026-03-13T16:57:32.966807",
+        "deal_score": 74.48,
+        "is_high_value": true,
+        "promotion_type": "regular_sale"
+      },
+      {
+        "app_id": 127000,
+        "title": "Outer Wilds",
+        "type": "game",
+        "current_price_usd": 17.99,
+        "original_price_usd": 29.99,
+        "discount_percent": 40,
+        "is_free": false,
+        "release_date": "Nov 12, 2021",
+        "developers": [
+          "Mobius Digital"
+        ],
+        "publishers": [
+          "Annapurna Interactive"
+        ],
+        "genres": [
+          "Puzzle",
+          "RPG"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Survival",
+          "Crafting",
+          "Atmospheric",
+          "Open World"
+        ],
+        "review_score": 95.0,
+        "review_count": 62000,
+        "review_summary": "",
+        "metacritic_score": 93,
+        "owners_estimate": "496,000-744,000",
+        "avg_playtime_forever": 512,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/127000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/127000",
+        "fetched_at": "2026-03-13T16:57:32.967116",
+        "deal_score": 73.21,
+        "is_high_value": true,
+        "promotion_type": "regular_sale"
+      },
+      {
+        "app_id": 128000,
+        "title": "Dave the Diver",
+        "type": "game",
+        "current_price_usd": 19.99,
+        "original_price_usd": 29.99,
+        "discount_percent": 33,
+        "is_free": false,
+        "release_date": "Nov 26, 2020",
+        "developers": [
+          "MINTROCKET"
+        ],
+        "publishers": [
+          "MINTROCKET"
+        ],
+        "genres": [
+          "RPG",
+          "Horror"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Pixel Art",
+          "Funny",
+          "Relaxing",
+          "Souls-like"
+        ],
+        "review_score": 93.0,
+        "review_count": 72000,
+        "review_summary": "",
+        "metacritic_score": 90,
+        "owners_estimate": "576,000-864,000",
+        "avg_playtime_forever": 532,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/128000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/128000",
+        "fetched_at": "2026-03-13T16:57:32.967133",
+        "deal_score": 70.47,
+        "is_high_value": false,
+        "promotion_type": "regular_sale"
+      }
+    ],
+    "budget_gems": [
+      {
+        "app_id": 115000,
+        "title": "Portal 2",
+        "type": "game",
+        "current_price_usd": 0.99,
+        "original_price_usd": 9.99,
+        "discount_percent": 90,
+        "is_free": false,
+        "release_date": "Nov 13, 2021",
+        "developers": [
+          "Valve"
+        ],
+        "publishers": [
+          "Valve"
+        ],
+        "genres": [
+          "Racing",
+          "Action"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Crafting",
+          "Souls-like",
+          "Co-op",
+          "Relaxing"
+        ],
+        "review_score": 99.0,
+        "review_count": 198000,
+        "review_summary": "",
+        "metacritic_score": 92,
+        "owners_estimate": "1,584,000-2,376,000",
+        "avg_playtime_forever": 217,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/115000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/115000",
+        "fetched_at": "2026-03-13T16:57:32.966940",
+        "deal_score": 93.79,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 119000,
+        "title": "INSIDE",
+        "type": "game",
+        "current_price_usd": 3.99,
+        "original_price_usd": 19.99,
+        "discount_percent": 80,
+        "is_free": false,
+        "release_date": "Nov 20, 2015",
+        "developers": [
+          "Playdead"
+        ],
+        "publishers": [
+          "Playdead"
+        ],
+        "genres": [
+          "Adventure",
+          "Simulation"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Crafting",
+          "Open World",
+          "Multiplayer",
+          "Turn-Based"
+        ],
+        "review_score": 93.0,
+        "review_count": 65000,
+        "review_summary": "",
+        "metacritic_score": 90,
+        "owners_estimate": "520,000-780,000",
+        "avg_playtime_forever": 159,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/119000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/119000",
+        "fetched_at": "2026-03-13T16:57:32.966988",
+        "deal_score": 85.2,
+        "is_high_value": true,
+        "promotion_type": "deep_discount"
+      },
+      {
+        "app_id": 124000,
+        "title": "Among Us",
+        "type": "game",
+        "current_price_usd": 1.99,
+        "original_price_usd": 4.99,
+        "discount_percent": 60,
+        "is_free": false,
+        "release_date": "Nov 8, 2024",
+        "developers": [
+          "Innersloth"
+        ],
+        "publishers": [
+          "Innersloth"
+        ],
+        "genres": [
+          "Action",
+          "Indie"
+        ],
+        "categories": [
+          "Single-player",
+          "Steam Achievements"
+        ],
+        "tags": [
+          "Multiplayer",
+          "Atmospheric",
+          "Story Rich",
+          "Open World"
+        ],
+        "review_score": 78.0,
+        "review_count": 320000,
+        "review_summary": "",
+        "metacritic_score": 76,
+        "owners_estimate": "2,560,000-3,840,000",
+        "avg_playtime_forever": 132,
+        "platforms": [
+          "windows",
+          "mac",
+          "linux"
+        ],
+        "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/124000/header.jpg",
+        "store_url": "https://store.steampowered.com/app/124000",
+        "fetched_at": "2026-03-13T16:57:32.967056",
+        "deal_score": 79.2,
+        "is_high_value": false,
+        "promotion_type": "major_sale"
+      }
+    ]
+  },
+  "all_games": [
+    {
+      "app_id": 100000,
+      "title": "Hades",
+      "type": "game",
+      "current_price_usd": 14.99,
+      "original_price_usd": 24.99,
+      "discount_percent": 75,
+      "is_free": false,
+      "release_date": "Nov 1, 2016",
+      "developers": [
+        "Supergiant Games"
+      ],
+      "publishers": [
+        "Supergiant Games"
+      ],
+      "genres": [
+        "Simulation",
+        "RPG"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Pixel Art",
+        "Funny",
+        "Roguelike",
+        "Atmospheric"
+      ],
+      "review_score": 96.0,
+      "review_count": 220000,
+      "review_summary": "",
+      "metacritic_score": 89,
+      "owners_estimate": "1,760,000-2,640,000",
+      "avg_playtime_forever": 658,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/100000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/100000",
+      "fetched_at": "2026-03-13T16:57:32.966689",
+      "deal_score": 82.62,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 101000,
+      "title": "Baldur's Gate 3",
+      "type": "game",
+      "current_price_usd": 47.99,
+      "original_price_usd": 59.99,
+      "discount_percent": 20,
+      "is_free": false,
+      "release_date": "Nov 19, 2016",
+      "developers": [
+        "Larian Studios"
+      ],
+      "publishers": [
+        "Larian Studios"
+      ],
+      "genres": [
+        "Puzzle",
+        "Indie"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Open World",
+        "Funny",
+        "Multiplayer",
+        "Pixel Art"
+      ],
+      "review_score": 97.0,
+      "review_count": 180000,
+      "review_summary": "",
+      "metacritic_score": 91,
+      "owners_estimate": "1,440,000-2,160,000",
+      "avg_playtime_forever": 716,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/101000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/101000",
+      "fetched_at": "2026-03-13T16:57:32.966732",
+      "deal_score": 66.15,
+      "is_high_value": false,
+      "promotion_type": "minor_sale"
+    },
+    {
+      "app_id": 102000,
+      "title": "Cyberpunk 2077",
+      "type": "game",
+      "current_price_usd": 23.99,
+      "original_price_usd": 59.99,
+      "discount_percent": 60,
+      "is_free": false,
+      "release_date": "Nov 18, 2015",
+      "developers": [
+        "CD Projekt RED"
+      ],
+      "publishers": [
+        "CD Projekt RED"
+      ],
+      "genres": [
+        "Indie",
+        "Puzzle"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Atmospheric",
+        "Story Rich",
+        "Funny",
+        "Souls-like"
+      ],
+      "review_score": 87.0,
+      "review_count": 310000,
+      "review_summary": "",
+      "metacritic_score": 84,
+      "owners_estimate": "2,480,000-3,720,000",
+      "avg_playtime_forever": 559,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/102000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/102000",
+      "fetched_at": "2026-03-13T16:57:32.966752",
+      "deal_score": 75.02,
+      "is_high_value": true,
+      "promotion_type": "high_rated_sale"
+    },
+    {
+      "app_id": 103000,
+      "title": "Elden Ring",
+      "type": "game",
+      "current_price_usd": 59.99,
+      "original_price_usd": 59.99,
+      "discount_percent": 0,
+      "is_free": false,
+      "release_date": "Nov 9, 2024",
+      "developers": [
+        "FromSoftware"
+      ],
+      "publishers": [
+        "Bandai Namco"
+      ],
+      "genres": [
+        "Action",
+        "Puzzle"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Difficult",
+        "Funny",
+        "Roguelike",
+        "Atmospheric"
+      ],
+      "review_score": 95.0,
+      "review_count": 140000,
+      "review_summary": "",
+      "metacritic_score": 91,
+      "owners_estimate": "1,120,000-1,680,000",
+      "avg_playtime_forever": 384,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/103000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/103000",
+      "fetched_at": "2026-03-13T16:57:32.966767",
+      "deal_score": 50.87,
+      "is_high_value": false,
+      "promotion_type": "none"
+    },
+    {
+      "app_id": 104000,
+      "title": "Hollow Knight",
+      "type": "game",
+      "current_price_usd": 7.49,
+      "original_price_usd": 14.99,
+      "discount_percent": 50,
+      "is_free": false,
+      "release_date": "Nov 7, 2017",
+      "developers": [
+        "Team Cherry"
+      ],
+      "publishers": [
+        "Team Cherry"
+      ],
+      "genres": [
+        "Adventure",
+        "Adventure"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Multiplayer",
+        "Funny",
+        "Survival",
+        "Relaxing"
+      ],
+      "review_score": 98.0,
+      "review_count": 250000,
+      "review_summary": "",
+      "metacritic_score": 90,
+      "owners_estimate": "2,000,000-3,000,000",
+      "avg_playtime_forever": 452,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/104000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/104000",
+      "fetched_at": "2026-03-13T16:57:32.966781",
+      "deal_score": 81.1,
+      "is_high_value": true,
+      "promotion_type": "high_rated_sale"
+    },
+    {
+      "app_id": 105000,
+      "title": "Stardew Valley",
+      "type": "game",
+      "current_price_usd": 10.04,
+      "original_price_usd": 14.99,
+      "discount_percent": 33,
+      "is_free": false,
+      "release_date": "Nov 9, 2024",
+      "developers": [
+        "ConcernedApe"
+      ],
+      "publishers": [
+        "ConcernedApe"
+      ],
+      "genres": [
+        "Action",
+        "Puzzle"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Atmospheric",
+        "Crafting",
+        "Souls-like",
+        "Multiplayer"
+      ],
+      "review_score": 98.0,
+      "review_count": 320000,
+      "review_summary": "",
+      "metacritic_score": 96,
+      "owners_estimate": "2,560,000-3,840,000",
+      "avg_playtime_forever": 665,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/105000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/105000",
+      "fetched_at": "2026-03-13T16:57:32.966794",
+      "deal_score": 76.43,
+      "is_high_value": false,
+      "promotion_type": "regular_sale"
+    },
+    {
+      "app_id": 106000,
+      "title": "Deep Rock Galactic",
+      "type": "game",
+      "current_price_usd": 17.99,
+      "original_price_usd": 29.99,
+      "discount_percent": 40,
+      "is_free": false,
+      "release_date": "Nov 27, 2019",
+      "developers": [
+        "Ghost Ship Games"
+      ],
+      "publishers": [
+        "Coffee Stain Studios"
+      ],
+      "genres": [
+        "Racing",
+        "Indie"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Funny",
+        "Relaxing",
+        "Turn-Based",
+        "2D"
+      ],
+      "review_score": 97.0,
+      "review_count": 95000,
+      "review_summary": "",
+      "metacritic_score": 90,
+      "owners_estimate": "760,000-1,140,000",
+      "avg_playtime_forever": 171,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/106000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/106000",
+      "fetched_at": "2026-03-13T16:57:32.966807",
+      "deal_score": 74.48,
+      "is_high_value": true,
+      "promotion_type": "regular_sale"
+    },
+    {
+      "app_id": 107000,
+      "title": "Disco Elysium",
+      "type": "game",
+      "current_price_usd": 7.99,
+      "original_price_usd": 39.99,
+      "discount_percent": 80,
+      "is_free": false,
+      "release_date": "Nov 22, 2015",
+      "developers": [
+        "ZA/UM"
+      ],
+      "publishers": [
+        "ZA/UM"
+      ],
+      "genres": [
+        "Indie",
+        "RPG"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Difficult",
+        "Co-op",
+        "Multiplayer",
+        "Pixel Art"
+      ],
+      "review_score": 92.0,
+      "review_count": 78000,
+      "review_summary": "",
+      "metacritic_score": 87,
+      "owners_estimate": "624,000-936,000",
+      "avg_playtime_forever": 384,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/107000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/107000",
+      "fetched_at": "2026-03-13T16:57:32.966820",
+      "deal_score": 82.85,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 108000,
+      "title": "Divinity: Original Sin 2",
+      "type": "game",
+      "current_price_usd": 17.99,
+      "original_price_usd": 44.99,
+      "discount_percent": 60,
+      "is_free": false,
+      "release_date": "Nov 21, 2022",
+      "developers": [
+        "Larian Studios"
+      ],
+      "publishers": [
+        "Larian Studios"
+      ],
+      "genres": [
+        "Adventure",
+        "Simulation"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Roguelike",
+        "Turn-Based",
+        "Relaxing",
+        "Pixel Art"
+      ],
+      "review_score": 93.0,
+      "review_count": 110000,
+      "review_summary": "",
+      "metacritic_score": 86,
+      "owners_estimate": "880,000-1,320,000",
+      "avg_playtime_forever": 799,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/108000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/108000",
+      "fetched_at": "2026-03-13T16:57:32.966832",
+      "deal_score": 77.3,
+      "is_high_value": true,
+      "promotion_type": "high_rated_sale"
+    },
+    {
+      "app_id": 109000,
+      "title": "Monster Hunter: World",
+      "type": "game",
+      "current_price_usd": 9.99,
+      "original_price_usd": 39.99,
+      "discount_percent": 75,
+      "is_free": false,
+      "release_date": "Nov 20, 2016",
+      "developers": [
+        "Capcom"
+      ],
+      "publishers": [
+        "Capcom"
+      ],
+      "genres": [
+        "Strategy",
+        "Horror"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Souls-like",
+        "Atmospheric",
+        "Pixel Art",
+        "Roguelike"
+      ],
+      "review_score": 88.0,
+      "review_count": 290000,
+      "review_summary": "",
+      "metacritic_score": 83,
+      "owners_estimate": "2,320,000-3,480,000",
+      "avg_playtime_forever": 376,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/109000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/109000",
+      "fetched_at": "2026-03-13T16:57:32.966845",
+      "deal_score": 81.09,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 110000,
+      "title": "Sekiro: Shadows Die Twice",
+      "type": "game",
+      "current_price_usd": 35.99,
+      "original_price_usd": 59.99,
+      "discount_percent": 40,
+      "is_free": false,
+      "release_date": "Nov 8, 2023",
+      "developers": [
+        "FromSoftware"
+      ],
+      "publishers": [
+        "Activision"
+      ],
+      "genres": [
+        "Adventure",
+        "Indie"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Relaxing",
+        "Difficult",
+        "Funny",
+        "Open World"
+      ],
+      "review_score": 91.0,
+      "review_count": 85000,
+      "review_summary": "",
+      "metacritic_score": 83,
+      "owners_estimate": "680,000-1,020,000",
+      "avg_playtime_forever": 132,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/110000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/110000",
+      "fetched_at": "2026-03-13T16:57:32.966869",
+      "deal_score": 69.52,
+      "is_high_value": true,
+      "promotion_type": "regular_sale"
+    },
+    {
+      "app_id": 111000,
+      "title": "Celeste",
+      "type": "game",
+      "current_price_usd": 9.99,
+      "original_price_usd": 19.99,
+      "discount_percent": 50,
+      "is_free": false,
+      "release_date": "Nov 13, 2020",
+      "developers": [
+        "Maddy Thorson"
+      ],
+      "publishers": [
+        "Maddy Thorson"
+      ],
+      "genres": [
+        "Simulation",
+        "Adventure"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Multiplayer",
+        "Pixel Art",
+        "2D",
+        "Atmospheric"
+      ],
+      "review_score": 97.0,
+      "review_count": 115000,
+      "review_summary": "",
+      "metacritic_score": 94,
+      "owners_estimate": "920,000-1,380,000",
+      "avg_playtime_forever": 771,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/111000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/111000",
+      "fetched_at": "2026-03-13T16:57:32.966882",
+      "deal_score": 78.92,
+      "is_high_value": true,
+      "promotion_type": "high_rated_sale"
+    },
+    {
+      "app_id": 112000,
+      "title": "Terraria",
+      "type": "game",
+      "current_price_usd": 9.99,
+      "original_price_usd": 9.99,
+      "discount_percent": 0,
+      "is_free": false,
+      "release_date": "Nov 13, 2022",
+      "developers": [
+        "Re-Logic"
+      ],
+      "publishers": [
+        "Re-Logic"
+      ],
+      "genres": [
+        "Horror",
+        "Sports"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Roguelike",
+        "Co-op",
+        "Funny",
+        "Pixel Art"
+      ],
+      "review_score": 98.0,
+      "review_count": 480000,
+      "review_summary": "",
+      "metacritic_score": 92,
+      "owners_estimate": "3,840,000-5,760,000",
+      "avg_playtime_forever": 369,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/112000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/112000",
+      "fetched_at": "2026-03-13T16:57:32.966895",
+      "deal_score": 59.66,
+      "is_high_value": false,
+      "promotion_type": "none"
+    },
+    {
+      "app_id": 113000,
+      "title": "Risk of Rain 2",
+      "type": "game",
+      "current_price_usd": 9.99,
+      "original_price_usd": 24.99,
+      "discount_percent": 75,
+      "is_free": false,
+      "release_date": "Nov 14, 2024",
+      "developers": [
+        "Hopoo Games"
+      ],
+      "publishers": [
+        "Gearbox Publishing"
+      ],
+      "genres": [
+        "Racing",
+        "Sports"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Survival",
+        "Turn-Based",
+        "Pixel Art",
+        "Roguelike"
+      ],
+      "review_score": 90.0,
+      "review_count": 92000,
+      "review_summary": "",
+      "metacritic_score": 85,
+      "owners_estimate": "736,000-1,104,000",
+      "avg_playtime_forever": 193,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/113000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/113000",
+      "fetched_at": "2026-03-13T16:57:32.966906",
+      "deal_score": 80.64,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 114000,
+      "title": "DOOM Eternal",
+      "type": "game",
+      "current_price_usd": 11.99,
+      "original_price_usd": 59.99,
+      "discount_percent": 80,
+      "is_free": false,
+      "release_date": "Nov 28, 2015",
+      "developers": [
+        "id Software"
+      ],
+      "publishers": [
+        "Bethesda Softworks"
+      ],
+      "genres": [
+        "RPG",
+        "Puzzle"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Roguelike",
+        "Story Rich",
+        "Funny",
+        "Relaxing"
+      ],
+      "review_score": 90.0,
+      "review_count": 72000,
+      "review_summary": "",
+      "metacritic_score": 84,
+      "owners_estimate": "576,000-864,000",
+      "avg_playtime_forever": 165,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/114000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/114000",
+      "fetched_at": "2026-03-13T16:57:32.966928",
+      "deal_score": 80.62,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 115000,
+      "title": "Portal 2",
+      "type": "game",
+      "current_price_usd": 0.99,
+      "original_price_usd": 9.99,
+      "discount_percent": 90,
+      "is_free": false,
+      "release_date": "Nov 13, 2021",
+      "developers": [
+        "Valve"
+      ],
+      "publishers": [
+        "Valve"
+      ],
+      "genres": [
+        "Racing",
+        "Action"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Crafting",
+        "Souls-like",
+        "Co-op",
+        "Relaxing"
+      ],
+      "review_score": 99.0,
+      "review_count": 198000,
+      "review_summary": "",
+      "metacritic_score": 92,
+      "owners_estimate": "1,584,000-2,376,000",
+      "avg_playtime_forever": 217,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/115000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/115000",
+      "fetched_at": "2026-03-13T16:57:32.966940",
+      "deal_score": 93.79,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 116000,
+      "title": "The Witcher 3",
+      "type": "game",
+      "current_price_usd": 7.99,
+      "original_price_usd": 39.99,
+      "discount_percent": 80,
+      "is_free": false,
+      "release_date": "Nov 25, 2023",
+      "developers": [
+        "CD Projekt RED"
+      ],
+      "publishers": [
+        "CD Projekt RED"
+      ],
+      "genres": [
+        "Simulation",
+        "Simulation"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Difficult",
+        "Story Rich",
+        "Turn-Based",
+        "Multiplayer"
+      ],
+      "review_score": 96.0,
+      "review_count": 260000,
+      "review_summary": "",
+      "metacritic_score": 91,
+      "owners_estimate": "2,080,000-3,120,000",
+      "avg_playtime_forever": 261,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/116000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/116000",
+      "fetched_at": "2026-03-13T16:57:32.966952",
+      "deal_score": 85.76,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 117000,
+      "title": "Cuphead",
+      "type": "game",
+      "current_price_usd": 19.99,
+      "original_price_usd": 19.99,
+      "discount_percent": 0,
+      "is_free": false,
+      "release_date": "Nov 1, 2022",
+      "developers": [
+        "Studio MDHR"
+      ],
+      "publishers": [
+        "Studio MDHR"
+      ],
+      "genres": [
+        "Simulation",
+        "RPG"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Souls-like",
+        "Difficult",
+        "Roguelike",
+        "Funny"
+      ],
+      "review_score": 94.0,
+      "review_count": 106000,
+      "review_summary": "",
+      "metacritic_score": 86,
+      "owners_estimate": "848,000-1,272,000",
+      "avg_playtime_forever": 740,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/117000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/117000",
+      "fetched_at": "2026-03-13T16:57:32.966964",
+      "deal_score": 54.06,
+      "is_high_value": false,
+      "promotion_type": "none"
+    },
+    {
+      "app_id": 118000,
+      "title": "Dead Cells",
+      "type": "game",
+      "current_price_usd": 8.99,
+      "original_price_usd": 24.99,
+      "discount_percent": 70,
+      "is_free": false,
+      "release_date": "Nov 27, 2019",
+      "developers": [
+        "Motion Twin"
+      ],
+      "publishers": [
+        "Motion Twin"
+      ],
+      "genres": [
+        "Sports",
+        "Strategy"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "2D",
+        "Pixel Art",
+        "Roguelike",
+        "Turn-Based"
+      ],
+      "review_score": 91.0,
+      "review_count": 88000,
+      "review_summary": "",
+      "metacritic_score": 85,
+      "owners_estimate": "704,000-1,056,000",
+      "avg_playtime_forever": 643,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/118000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/118000",
+      "fetched_at": "2026-03-13T16:57:32.966976",
+      "deal_score": 80.46,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 119000,
+      "title": "INSIDE",
+      "type": "game",
+      "current_price_usd": 3.99,
+      "original_price_usd": 19.99,
+      "discount_percent": 80,
+      "is_free": false,
+      "release_date": "Nov 20, 2015",
+      "developers": [
+        "Playdead"
+      ],
+      "publishers": [
+        "Playdead"
+      ],
+      "genres": [
+        "Adventure",
+        "Simulation"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Crafting",
+        "Open World",
+        "Multiplayer",
+        "Turn-Based"
+      ],
+      "review_score": 93.0,
+      "review_count": 65000,
+      "review_summary": "",
+      "metacritic_score": 90,
+      "owners_estimate": "520,000-780,000",
+      "avg_playtime_forever": 159,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/119000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/119000",
+      "fetched_at": "2026-03-13T16:57:32.966988",
+      "deal_score": 85.2,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 120000,
+      "title": "Slay the Spire",
+      "type": "game",
+      "current_price_usd": 12.49,
+      "original_price_usd": 24.99,
+      "discount_percent": 50,
+      "is_free": false,
+      "release_date": "Nov 19, 2018",
+      "developers": [
+        "MegaCrit"
+      ],
+      "publishers": [
+        "Humble Games"
+      ],
+      "genres": [
+        "RPG",
+        "Sports"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Multiplayer",
+        "Atmospheric",
+        "Crafting",
+        "Funny"
+      ],
+      "review_score": 95.0,
+      "review_count": 142000,
+      "review_summary": "",
+      "metacritic_score": 87,
+      "owners_estimate": "1,136,000-1,704,000",
+      "avg_playtime_forever": 228,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/120000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/120000",
+      "fetched_at": "2026-03-13T16:57:32.967000",
+      "deal_score": 77.6,
+      "is_high_value": true,
+      "promotion_type": "high_rated_sale"
+    },
+    {
+      "app_id": 121000,
+      "title": "Subnautica",
+      "type": "game",
+      "current_price_usd": 7.49,
+      "original_price_usd": 29.99,
+      "discount_percent": 75,
+      "is_free": false,
+      "release_date": "Nov 22, 2017",
+      "developers": [
+        "Unknown Worlds"
+      ],
+      "publishers": [
+        "Unknown Worlds"
+      ],
+      "genres": [
+        "Horror",
+        "Racing"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Souls-like",
+        "Roguelike",
+        "Co-op",
+        "Funny"
+      ],
+      "review_score": 92.0,
+      "review_count": 120000,
+      "review_summary": "",
+      "metacritic_score": 87,
+      "owners_estimate": "960,000-1,440,000",
+      "avg_playtime_forever": 316,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/121000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/121000",
+      "fetched_at": "2026-03-13T16:57:32.967015",
+      "deal_score": 82.67,
+      "is_high_value": true,
+      "promotion_type": "deep_discount"
+    },
+    {
+      "app_id": 122000,
+      "title": "Factorio",
+      "type": "game",
+      "current_price_usd": 35.0,
+      "original_price_usd": 35.0,
+      "discount_percent": 0,
+      "is_free": false,
+      "release_date": "Nov 25, 2023",
+      "developers": [
+        "Wube Software"
+      ],
+      "publishers": [
+        "Wube Software"
+      ],
+      "genres": [
+        "Indie",
+        "Adventure"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Atmospheric",
+        "Co-op",
+        "Survival",
+        "Story Rich"
+      ],
+      "review_score": 97.0,
+      "review_count": 88000,
+      "review_summary": "",
+      "metacritic_score": 92,
+      "owners_estimate": "704,000-1,056,000",
+      "avg_playtime_forever": 629,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/122000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/122000",
+      "fetched_at": "2026-03-13T16:57:32.967028",
+      "deal_score": 53.09,
+      "is_high_value": false,
+      "promotion_type": "none"
+    },
+    {
+      "app_id": 123000,
+      "title": "RimWorld",
+      "type": "game",
+      "current_price_usd": 34.99,
+      "original_price_usd": 34.99,
+      "discount_percent": 0,
+      "is_free": false,
+      "release_date": "Nov 4, 2022",
+      "developers": [
+        "Ludeon Studios"
+      ],
+      "publishers": [
+        "Ludeon Studios"
+      ],
+      "genres": [
+        "Indie",
+        "Racing"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Pixel Art",
+        "Multiplayer",
+        "Turn-Based",
+        "Open World"
+      ],
+      "review_score": 96.0,
+      "review_count": 100000,
+      "review_summary": "",
+      "metacritic_score": 90,
+      "owners_estimate": "800,000-1,200,000",
+      "avg_playtime_forever": 335,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/123000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/123000",
+      "fetched_at": "2026-03-13T16:57:32.967039",
+      "deal_score": 52.83,
+      "is_high_value": false,
+      "promotion_type": "none"
+    },
+    {
+      "app_id": 124000,
+      "title": "Among Us",
+      "type": "game",
+      "current_price_usd": 1.99,
+      "original_price_usd": 4.99,
+      "discount_percent": 60,
+      "is_free": false,
+      "release_date": "Nov 8, 2024",
+      "developers": [
+        "Innersloth"
+      ],
+      "publishers": [
+        "Innersloth"
+      ],
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Multiplayer",
+        "Atmospheric",
+        "Story Rich",
+        "Open World"
+      ],
+      "review_score": 78.0,
+      "review_count": 320000,
+      "review_summary": "",
+      "metacritic_score": 76,
+      "owners_estimate": "2,560,000-3,840,000",
+      "avg_playtime_forever": 132,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/124000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/124000",
+      "fetched_at": "2026-03-13T16:57:32.967056",
+      "deal_score": 79.2,
+      "is_high_value": false,
+      "promotion_type": "major_sale"
+    },
+    {
+      "app_id": 125000,
+      "title": "Valheim",
+      "type": "game",
+      "current_price_usd": 13.99,
+      "original_price_usd": 19.99,
+      "discount_percent": 30,
+      "is_free": false,
+      "release_date": "Nov 3, 2020",
+      "developers": [
+        "Iron Gate Studio"
+      ],
+      "publishers": [
+        "Coffee Stain Publishing"
+      ],
+      "genres": [
+        "Sports",
+        "Indie"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Pixel Art",
+        "Co-op",
+        "Story Rich",
+        "Crafting"
+      ],
+      "review_score": 89.0,
+      "review_count": 115000,
+      "review_summary": "",
+      "metacritic_score": 83,
+      "owners_estimate": "920,000-1,380,000",
+      "avg_playtime_forever": 235,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/125000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/125000",
+      "fetched_at": "2026-03-13T16:57:32.967078",
+      "deal_score": 69.8,
+      "is_high_value": false,
+      "promotion_type": "regular_sale"
+    },
+    {
+      "app_id": 126000,
+      "title": "No Man's Sky",
+      "type": "game",
+      "current_price_usd": 29.99,
+      "original_price_usd": 59.99,
+      "discount_percent": 50,
+      "is_free": false,
+      "release_date": "Nov 19, 2024",
+      "developers": [
+        "Hello Games"
+      ],
+      "publishers": [
+        "Hello Games"
+      ],
+      "genres": [
+        "Horror",
+        "Indie"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Pixel Art",
+        "Difficult",
+        "Crafting",
+        "Survival"
+      ],
+      "review_score": 85.0,
+      "review_count": 95000,
+      "review_summary": "",
+      "metacritic_score": 83,
+      "owners_estimate": "760,000-1,140,000",
+      "avg_playtime_forever": 199,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/126000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/126000",
+      "fetched_at": "2026-03-13T16:57:32.967096",
+      "deal_score": 70.13,
+      "is_high_value": true,
+      "promotion_type": "high_rated_sale"
+    },
+    {
+      "app_id": 127000,
+      "title": "Outer Wilds",
+      "type": "game",
+      "current_price_usd": 17.99,
+      "original_price_usd": 29.99,
+      "discount_percent": 40,
+      "is_free": false,
+      "release_date": "Nov 12, 2021",
+      "developers": [
+        "Mobius Digital"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "genres": [
+        "Puzzle",
+        "RPG"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Survival",
+        "Crafting",
+        "Atmospheric",
+        "Open World"
+      ],
+      "review_score": 95.0,
+      "review_count": 62000,
+      "review_summary": "",
+      "metacritic_score": 93,
+      "owners_estimate": "496,000-744,000",
+      "avg_playtime_forever": 512,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/127000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/127000",
+      "fetched_at": "2026-03-13T16:57:32.967116",
+      "deal_score": 73.21,
+      "is_high_value": true,
+      "promotion_type": "regular_sale"
+    },
+    {
+      "app_id": 128000,
+      "title": "Dave the Diver",
+      "type": "game",
+      "current_price_usd": 19.99,
+      "original_price_usd": 29.99,
+      "discount_percent": 33,
+      "is_free": false,
+      "release_date": "Nov 26, 2020",
+      "developers": [
+        "MINTROCKET"
+      ],
+      "publishers": [
+        "MINTROCKET"
+      ],
+      "genres": [
+        "RPG",
+        "Horror"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Pixel Art",
+        "Funny",
+        "Relaxing",
+        "Souls-like"
+      ],
+      "review_score": 93.0,
+      "review_count": 72000,
+      "review_summary": "",
+      "metacritic_score": 90,
+      "owners_estimate": "576,000-864,000",
+      "avg_playtime_forever": 532,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/128000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/128000",
+      "fetched_at": "2026-03-13T16:57:32.967133",
+      "deal_score": 70.47,
+      "is_high_value": false,
+      "promotion_type": "regular_sale"
+    },
+    {
+      "app_id": 129000,
+      "title": "Palworld",
+      "type": "game",
+      "current_price_usd": 26.99,
+      "original_price_usd": 29.99,
+      "discount_percent": 20,
+      "is_free": false,
+      "release_date": "Nov 9, 2017",
+      "developers": [
+        "Pocketpair"
+      ],
+      "publishers": [
+        "Pocketpair"
+      ],
+      "genres": [
+        "Horror",
+        "Sports"
+      ],
+      "categories": [
+        "Single-player",
+        "Steam Achievements"
+      ],
+      "tags": [
+        "Pixel Art",
+        "Relaxing",
+        "Multiplayer",
+        "Crafting"
+      ],
+      "review_score": 72.0,
+      "review_count": 220000,
+      "review_summary": "",
+      "metacritic_score": 70,
+      "owners_estimate": "1,760,000-2,640,000",
+      "avg_playtime_forever": 151,
+      "platforms": [
+        "windows",
+        "mac",
+        "linux"
+      ],
+      "header_image": "https://cdn.akamai.steamstatic.com/steam/apps/129000/header.jpg",
+      "store_url": "https://store.steampowered.com/app/129000",
+      "fetched_at": "2026-03-13T16:57:32.967145",
+      "deal_score": 58.42,
+      "is_high_value": false,
+      "promotion_type": "minor_sale"
+    }
+  ]
+}
